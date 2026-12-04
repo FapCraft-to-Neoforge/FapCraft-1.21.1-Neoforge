@@ -8,6 +8,12 @@
 
 ---
 
+## [0.1.6.86] — 2026-12-04
+### [FIXED]
+- **Возвращена точная ванильная позиция 3D-руки от первого лица в [GirlRenderer.java](src/main/java/com/chm/sexmod/client/GirlRenderer.java)**:
+  - Восстановлена матрица `ItemInHandRenderer` с точным смещением плеча `PlayerRenderer` (`-0.293F, 0.117F, 0.0F` + `XP(180°)`), чтобы 3D-рука располагалась 1-в-1 с ванильной рукой игрока.
+  - Сохранены равномерное масштабирование (`uniformScale`) для пропорций 3D-элементов (рукава, браслеты, когти) и сброс `restoreArmBoneFromSnapshot(armBone)` в `finally`.
+
 ## [0.1.6.85] — 2026-12-04
 ### [FIXED]
 - **Улучшен и очищен 3D-рендер руки от первого лица в [GirlRenderer.java](src/main/java/com/chm/sexmod/client/GirlRenderer.java)**:

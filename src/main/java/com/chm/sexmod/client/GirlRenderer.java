@@ -316,12 +316,16 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
         poseStack.mulPose(Axis.YP.rotationDegrees(side * swingSin * 70.0F));
         poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -20.0F));
 
-        // 1. Прямой рендер 3D-руки из BakedGeoModel (без ванильного разворота XP(180°), который зеркалит Z)
+        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
+        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
+        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
+
+        // 1. Рендер 3D-руки из BakedGeoModel точно в ванильной позиции плеча (-5/16 * 0.9375, +2/16 * 0.9375, 0)
         poseStack.pushPose();
-        poseStack.translate(side * -0.04F, 0.10F, 0.34F);
-        poseStack.mulPose(Axis.XP.rotationDegrees(84.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * -24.0F));
-        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 6.0F));
+        poseStack.translate(side * -0.293F, 0.117F, 0.0F);
+        poseStack.mulPose(Axis.XP.rotationDegrees(180.0F));
         if (render3dArmFromModel(type, skinId, poseStack, bufferSource, packedLight)) {
             poseStack.popPose();
             poseStack.popPose();
@@ -330,11 +334,6 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
         poseStack.popPose();
 
         // 2. Fallback на ванильную руку с hand.png, если у модели отсутствует пригодная 3D-кость руки
-        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
-        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
-        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
-        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
         poseStack.translate(0.5F, 1.1F, 0.0F);
         poseStack.scale(2.8F, 2.8F, 2.8F);
 
