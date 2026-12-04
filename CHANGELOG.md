@@ -8,6 +8,12 @@
 
 ---
 
+## [0.1.6.84] — 2026-12-04
+### [CHANGED]
+- **Чистка репозитория и оптимизация кэша анимаций**:
+  - Удалена устаревшая папка `tools/` с одноразовыми скриптами и неиспользуемый класс `AgeGateScreen.java`.
+  - В `AnimationIndex.java` кэш `CACHE` переведён на `ConcurrentHashMap` (убрана блокировка `synchronized` на каждом вызове `AnimationIndex.get(...)`).
+
 ## [0.1.6.83] — 2026-12-03
 ### [FIXED]
 - **Учёт `GeoCube.pivot()` и `GeoCube.rotation()` при измерении 3D-руки от первого лица в [GirlRenderer.java](src/main/java/com/chm/sexmod/client/GirlRenderer.java)**:

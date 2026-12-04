@@ -14,6 +14,7 @@ import java.util.HashSet;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 
 /** Длины, флаги цикла и тайминги переключения одежды из оригинального JSON. */
 public final class AnimationIndex {
@@ -31,7 +32,7 @@ public final class AnimationIndex {
         }
     }
 
-    private static final Map<GirlType, AnimationIndex> CACHE = new HashMap<>();
+    private static final Map<GirlType, AnimationIndex> CACHE = new ConcurrentHashMap<>();
     private final Map<String, Clip> clips = new HashMap<>();
 
     private AnimationIndex(GirlType type) {
@@ -90,7 +91,7 @@ public final class AnimationIndex {
         return -1;
     }
 
-    public static synchronized AnimationIndex get(GirlType type) {
+    public static AnimationIndex get(GirlType type) {
         return CACHE.computeIfAbsent(type, AnimationIndex::new);
     }
 
