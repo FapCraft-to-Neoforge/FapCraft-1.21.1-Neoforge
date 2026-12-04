@@ -311,10 +311,10 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
 
         // 1. Прямой рендер 3D-руки из BakedGeoModel в естественной позе от 1-го лица (без ванильного разворота PlayerModel)
         poseStack.pushPose();
-        poseStack.translate(side * (offsetX + 0.82F), offsetY - 0.60F + equipProgress * -0.6F, offsetZ - 0.42F);
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * (12.0F + swingSin * 35.0F)));
+        poseStack.translate(side * (offsetX + 0.80F), offsetY - 0.56F + equipProgress * -0.6F, offsetZ - 0.48F);
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * (10.0F + swingSin * 35.0F)));
         poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -15.0F));
-        poseStack.mulPose(Axis.XP.rotationDegrees(106.0F));
+        poseStack.mulPose(Axis.XP.rotationDegrees(92.0F));
         poseStack.mulPose(Axis.YP.rotationDegrees(side * 18.0F));
         if (render3dArmFromModel(type, skinId, poseStack, bufferSource, packedLight)) {
             poseStack.popPose();
