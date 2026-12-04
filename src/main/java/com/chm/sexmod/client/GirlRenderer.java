@@ -309,31 +309,30 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
         float swingSq = Mth.sin(swingProgress * swingProgress * Mth.PI);
         float swingSin = Mth.sin(swing * Mth.PI);
 
-        // Общая ванильная позиция и анимация взмаха/доставания руки от первого лица
+        // 1. Прямой рендер 3D-руки из BakedGeoModel в естественной позе от 1-го лица (без ванильного разворота PlayerModel)
         poseStack.pushPose();
-        poseStack.translate(side * (offsetX + 0.64000005F), offsetY - 0.6F + equipProgress * -0.6F, offsetZ - 0.71999997F);
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * 45.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * swingSin * 70.0F));
-        poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -20.0F));
-
-        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
-        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
-        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
-        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
-
-        // 1. Рендер 3D-руки из BakedGeoModel точно в ванильной позиции плеча (-5/16 * 0.9375, +2/16 * 0.9375, 0)
-        poseStack.pushPose();
-        poseStack.translate(side * -0.293F, 0.117F, 0.0F);
-        poseStack.mulPose(Axis.XP.rotationDegrees(180.0F));
+        poseStack.translate(side * (offsetX + 0.82F), offsetY - 0.60F + equipProgress * -0.6F, offsetZ - 0.42F);
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * (12.0F + swingSin * 35.0F)));
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -15.0F));
+        poseStack.mulPose(Axis.XP.rotationDegrees(106.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * 18.0F));
         if (render3dArmFromModel(type, skinId, poseStack, bufferSource, packedLight)) {
-            poseStack.popPose();
             poseStack.popPose();
             return;
         }
         poseStack.popPose();
 
         // 2. Fallback на ванильную руку с hand.png, если у модели отсутствует пригодная 3D-кость руки
+        poseStack.pushPose();
+        poseStack.translate(side * (offsetX + 0.64000005F), offsetY - 0.6F + equipProgress * -0.6F, offsetZ - 0.71999997F);
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * 45.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * swingSin * 70.0F));
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -20.0F));
+        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
+        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
+        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
         poseStack.translate(0.5F, 1.1F, 0.0F);
         poseStack.scale(2.8F, 2.8F, 2.8F);
 
