@@ -801,15 +801,6 @@
     "hand": "textures/skins/bia/ext_koshkabia/hand.png"
   },
   {
-    "type": "allie",
-    "id": "ext_1_0_pokeball",
-    "name": "Pokeball",
-    "model": null,
-    "nude": null,
-    "texture": "skins/allie/ext_1_0_pokeball/texture.png",
-    "hand": "textures/skins/allie/ext_1_0_pokeball/hand.png"
-  },
-  {
     "type": "bee",
     "id": "ext_1_1_beedrill",
     "name": "Beedrill",

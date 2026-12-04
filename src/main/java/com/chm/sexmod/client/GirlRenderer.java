@@ -316,16 +316,12 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
         poseStack.mulPose(Axis.YP.rotationDegrees(side * swingSin * 70.0F));
         poseStack.mulPose(Axis.ZP.rotationDegrees(side * swingSq * -20.0F));
 
-        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
-        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
-        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
-        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
-        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
-
-        // 1. Попытка рендера реальной 3D-руки из BakedGeoModel текущего скина
+        // 1. Прямой рендер 3D-руки из BakedGeoModel (без ванильного разворота XP(180°), который зеркалит Z)
         poseStack.pushPose();
-        poseStack.translate(side * -0.375F, 0.0F, 0.0F);
-        poseStack.mulPose(Axis.XP.rotationDegrees(180.0F));
+        poseStack.translate(side * -0.04F, 0.10F, 0.34F);
+        poseStack.mulPose(Axis.XP.rotationDegrees(84.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * -24.0F));
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 6.0F));
         if (render3dArmFromModel(type, skinId, poseStack, bufferSource, packedLight)) {
             poseStack.popPose();
             poseStack.popPose();
@@ -334,6 +330,11 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
         poseStack.popPose();
 
         // 2. Fallback на ванильную руку с hand.png, если у модели отсутствует пригодная 3D-кость руки
+        poseStack.translate(side * -1.0F, 3.6F, 3.5F);
+        poseStack.mulPose(Axis.ZP.rotationDegrees(side * 120.0F));
+        poseStack.mulPose(Axis.XP.rotationDegrees(200.0F));
+        poseStack.mulPose(Axis.YP.rotationDegrees(side * -135.0F));
+        poseStack.translate(side * 5.6F, 0.0F, 0.0F);
         poseStack.translate(0.5F, 1.1F, 0.0F);
         poseStack.scale(2.8F, 2.8F, 2.8F);
 
@@ -391,9 +392,9 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
 
         ArmMetrics metrics = computeTransformedArmMetrics(armBone);
         if (metrics != null) {
-            float normXZ = metrics.width > 0.04F ? Mth.clamp(0.25F / metrics.width, 0.75F, 2.5F) : 1.0F;
-            float normY = metrics.length > 0.08F ? Mth.clamp(0.75F / metrics.length, 0.75F, 2.0F) : 1.0F;
-            poseStack.scale(normXZ, normY, normXZ);
+            // Равномерное масштабирование по длине руки сохраняет пропорции всех 3D-элементов (рукава, браслеты, когти)
+            float uniformScale = metrics.length > 0.08F ? Mth.clamp(0.75F / metrics.length, 0.75F, 1.8F) : 1.0F;
+            poseStack.scale(uniformScale, uniformScale, uniformScale);
             poseStack.mulPose(metrics.align);
             poseStack.translate(-metrics.shoulder.x, -metrics.shoulder.y, -metrics.shoulder.z);
         } else {
@@ -427,6 +428,7 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
             girlRenderer.activeBufferSource = prevBufferSource;
             girlRenderer.activePackedLight = prevLight;
             girlRenderer.activePackedOverlay = prevOverlay;
+            restoreArmBoneFromSnapshot(armBone);
         }
         return true;
     }
@@ -485,6 +487,26 @@ public final class GirlRenderer extends GeoEntityRenderer<GirlEntity> {
                 || lower.contains("finger")
                 || lower.contains("claw")
                 || lower.contains("paw");
+    }
+
+    private static void restoreArmBoneFromSnapshot(GeoBone bone) {
+        bone.setHidden(false);
+        bone.setChildrenHidden(false);
+        BoneSnapshot init = bone.getInitialSnapshot();
+        if (init != null) {
+            bone.setPosX(init.getOffsetX());
+            bone.setPosY(init.getOffsetY());
+            bone.setPosZ(init.getOffsetZ());
+            bone.setRotX(init.getRotX());
+            bone.setRotY(init.getRotY());
+            bone.setRotZ(init.getRotZ());
+            bone.setScaleX(init.getScaleX());
+            bone.setScaleY(init.getScaleY());
+            bone.setScaleZ(init.getScaleZ());
+        }
+        for (GeoBone child : bone.getChildBones()) {
+            restoreArmBoneFromSnapshot(child);
+        }
     }
 
     private static void prepareArmBoneForFirstPerson(GeoBone bone, boolean isRoot) {
