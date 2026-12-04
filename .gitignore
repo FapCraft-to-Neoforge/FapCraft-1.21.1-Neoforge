@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+out/
+logs/
+.idea/
+.vscode/
+*.iml
+*.log
+*.bak
+.DS_Store
+Thumbs.db

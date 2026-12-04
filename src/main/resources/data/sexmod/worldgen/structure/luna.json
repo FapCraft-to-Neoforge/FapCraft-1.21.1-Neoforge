@@ -1,0 +1,12 @@
+{
+  "type": "sexmod:safe_jigsaw",
+  "biomes": "#sexmod:has_structure/luna",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "start_pool": "sexmod:luna",
+  "start_height": -1,
+  "max_slope": 99,
+  "check_radius": 5,
+  "ocean_only": true
+}

@@ -1,0 +1,12 @@
+{
+  "type": "sexmod:safe_jigsaw",
+  "biomes": "#sexmod:has_structure/jenny",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "sexmod:jenny",
+  "start_height": 0,
+  "max_slope": 3,
+  "check_radius": 4,
+  "ocean_only": false
+}

@@ -1,0 +1,3332 @@
+[
+  {
+    "type": "ellie",
+    "id": "ext_specter",
+    "name": "Specter",
+    "model": "geo/skins/shared/b4a4d7f76489.geo.json",
+    "nude": "geo/skins/ellie/specter/nude.geo.json",
+    "texture": "skins/ellie/ext_specter/texture.png",
+    "hand": "textures/skins/ellie/ext_specter/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_1_2_alice_the_angel",
+    "name": "Alice the Angel",
+    "model": "geo/skins/shared/15a0cb6e87db.geo.json",
+    "nude": "geo/skins/shared/1c330b1e8a75.geo.json",
+    "texture": "skins/ellie/ext_1_2_alice_the_angel/texture.png",
+    "hand": "textures/skins/ellie/ext_1_2_alice_the_angel/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ink_monster",
+    "name": "Ink Monster",
+    "model": "geo/skins/shared/45d8116c8008.geo.json",
+    "nude": "geo/skins/shared/c47db1440ae8.geo.json",
+    "texture": "skins/ellie/ext_ink_monster/texture.png",
+    "hand": "textures/skins/ellie/ext_ink_monster/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_cheshire",
+    "name": "Cheshire",
+    "model": "geo/skins/shared/3a8f824469b2.geo.json",
+    "nude": "geo/skins/shared/4dd74fd8ccb6.geo.json",
+    "texture": "skins/bia/ext_cheshire/texture.png",
+    "hand": "textures/skins/bia/ext_cheshire/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_redhood",
+    "name": "Redhood",
+    "model": "geo/skins/shared/77f964daa5d1.geo.json",
+    "nude": "geo/skins/shared/3e96d4835d50.geo.json",
+    "texture": "skins/jenny/ext_redhood/texture.png",
+    "hand": "textures/skins/jenny/ext_redhood/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_trixie_colette",
+    "name": "Trixie Colette",
+    "model": "geo/skins/shared/6fcab2fbfd26.geo.json",
+    "nude": "geo/skins/shared/2ea3d79392d5.geo.json",
+    "texture": "skins/jenny/ext_trixie_colette/texture.png",
+    "hand": "textures/skins/jenny/ext_trixie_colette/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_colette",
+    "name": "Colette",
+    "model": "geo/skins/shared/d5c7a8f40403.geo.json",
+    "nude": "geo/skins/jenny/ext_colette/nude.geo.json",
+    "texture": "skins/jenny/ext_colette/texture.png",
+    "hand": "textures/skins/jenny/ext_colette/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_melodie",
+    "name": "Melodie",
+    "model": "geo/skins/shared/9de90d150c1f.geo.json",
+    "nude": "geo/skins/shared/169e1a111225.geo.json",
+    "texture": "skins/bia/ext_melodie/texture.png",
+    "hand": "textures/skins/bia/ext_melodie/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_sifmelodie",
+    "name": "SifMelodie",
+    "model": "geo/skins/shared/1191619b21a7.geo.json",
+    "nude": "geo/skins/bia/ext_sifmelodie/nude.geo.json",
+    "texture": "skins/bia/ext_sifmelodie/texture.png",
+    "hand": "textures/skins/bia/ext_sifmelodie/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_tara_allie",
+    "name": "Tara",
+    "model": "geo/skins/allie/ext_tara_allie/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_tara_allie/texture.png",
+    "hand": "textures/skins/allie/ext_tara_allie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_lucy_cyberpunk",
+    "name": "Lucy (Cyberpunk)",
+    "model": "geo/skins/shared/7cb2734c5e3d.geo.json",
+    "nude": "geo/skins/jenny/ext_lucy_cyberpunk/nude.geo.json",
+    "texture": "skins/jenny/ext_lucy_cyberpunk/texture.png",
+    "hand": "textures/skins/jenny/ext_lucy_cyberpunk/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_monika",
+    "name": "Monika",
+    "model": "geo/skins/shared/121fc10f236d.geo.json",
+    "nude": "geo/skins/shared/8af857feb9fc.geo.json",
+    "texture": "skins/jenny/ext_jenny_monika/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_monika/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_luna_natsuki",
+    "name": "Natsuki",
+    "model": "geo/skins/shared/92692920641e.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_luna_natsuki/texture.png",
+    "hand": "textures/skins/luna/ext_luna_natsuki/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_fixed",
+    "name": "Bia (Fixed)",
+    "model": "geo/skins/shared/4a4b97aa3a63.geo.json",
+    "nude": "geo/skins/shared/6f5e4963589f.geo.json",
+    "texture": "skins/bia/ext_fixed/texture.png",
+    "hand": "textures/skins/bia/ext_fixed/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_yuri_ellie",
+    "name": "Yuri",
+    "model": "geo/skins/shared/fd406af743cf.geo.json",
+    "nude": "geo/skins/shared/344e0dc63a4c.geo.json",
+    "texture": "skins/ellie/ext_yuri_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_yuri_ellie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_android18",
+    "name": "Android 18",
+    "model": "geo/skins/shared/f2daed30a72d.geo.json",
+    "nude": "geo/skins/shared/a3585f8c901c.geo.json",
+    "texture": "skins/ellie/ext_android18/texture.png",
+    "hand": "textures/skins/ellie/ext_android18/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_android18_2",
+    "name": "Android 18 (Alt)",
+    "model": "geo/skins/shared/044671735961.geo.json",
+    "nude": "geo/skins/shared/e4829c80154a.geo.json",
+    "texture": "skins/ellie/ext_android18_2/texture.png",
+    "hand": "textures/skins/ellie/ext_android18_2/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_caulifia",
+    "name": "Caulifla",
+    "model": "geo/skins/shared/2aa077f9428b.geo.json",
+    "nude": "geo/skins/shared/19c444570fa9.geo.json",
+    "texture": "skins/ellie/ext_caulifia/texture.png",
+    "hand": "textures/skins/ellie/ext_caulifia/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_chi_chi",
+    "name": "Chi-Chi",
+    "model": "geo/skins/shared/642d3c8c2377.geo.json",
+    "nude": "geo/skins/shared/01af1d5b2d78.geo.json",
+    "texture": "skins/jenny/ext_chi_chi/texture.png",
+    "hand": "textures/skins/jenny/ext_chi_chi/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_queen_marika_and_miquella_the_kind",
+    "name": "Queen Marika & Miquella",
+    "model": "geo/skins/shared/029a9a7867b6.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_queen_marika_and_miquella_the_kind/texture.png",
+    "hand": "textures/skins/galath/ext_queen_marika_and_miquella_the_kind/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_malenia_for_ellie",
+    "name": "Malenia",
+    "model": "geo/skins/shared/e2a9c7fab263.geo.json",
+    "nude": "geo/skins/shared/537fb9d7366c.geo.json",
+    "texture": "skins/ellie/ext_malenia_for_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_malenia_for_ellie/hand.png"
+  },
+  {
+    "type": "kobold",
+    "id": "ext_deathclawkobold",
+    "name": "Deathclaw",
+    "model": "geo/skins/kobold/ext_deathclawkobold/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/kobold/ext_deathclawkobold/texture.png",
+    "hand": "textures/skins/kobold/ext_deathclawkobold/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_vault_girl",
+    "name": "Vault Girl",
+    "model": "geo/skins/shared/74a121d620c8.geo.json",
+    "nude": "geo/skins/shared/5e2391b4a279.geo.json",
+    "texture": "skins/jenny/ext_vault_girl/texture.png",
+    "hand": "textures/skins/jenny/ext_vault_girl/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_marionette_dressed",
+    "name": "Marionette (Dressed)",
+    "model": "geo/skins/shared/13c76abdb085.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_marionette_dressed/texture.png",
+    "hand": "textures/skins/allie/ext_marionette_dressed/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_marionette_nude",
+    "name": "Marionette (Nude)",
+    "model": "geo/skins/shared/64bef9eb00bb.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_marionette_nude/texture.png",
+    "hand": "textures/skins/allie/ext_marionette_nude/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_moon",
+    "name": "Moon",
+    "model": "geo/skins/shared/55c58073b542.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_moon/texture.png",
+    "hand": "textures/skins/bee/ext_moon/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_sun",
+    "name": "Sun",
+    "model": "geo/skins/shared/3ed1b0f0ae24.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_sun/texture.png",
+    "hand": "textures/skins/bee/ext_sun/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_circus_baby",
+    "name": "Circus Baby",
+    "model": "geo/skins/shared/42a5e1211b91.geo.json",
+    "nude": "geo/skins/shared/bbf607739226.geo.json",
+    "texture": "skins/ellie/ext_circus_baby/texture.png",
+    "hand": "textures/skins/ellie/ext_circus_baby/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_golden_fredina",
+    "name": "Golden Fredina",
+    "model": "geo/skins/shared/e7a811422a6c.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_golden_fredina/texture.png",
+    "hand": "textures/skins/galath/ext_golden_fredina/hand.png"
+  },
+  {
+    "type": "goblin",
+    "id": "ext_puppetgoblin",
+    "name": "Puppet",
+    "model": "geo/skins/goblin/ext_puppetgoblin/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/goblin/ext_puppetgoblin/texture.png",
+    "hand": "textures/skins/goblin/ext_puppetgoblin/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_bonnie",
+    "name": "Bonnie",
+    "model": "geo/skins/shared/bad2485844d3.geo.json",
+    "nude": "geo/skins/shared/ee77c84245ff.geo.json",
+    "texture": "skins/jenny/ext_bonnie/texture.png",
+    "hand": "textures/skins/jenny/ext_bonnie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fix_christima_ballora",
+    "name": "Christina Ballora",
+    "model": "geo/skins/shared/e4a500a87852.geo.json",
+    "nude": "geo/skins/shared/2cd33fd2db77.geo.json",
+    "texture": "skins/jenny/ext_fix_christima_ballora/texture.png",
+    "hand": "textures/skins/jenny/ext_fix_christima_ballora/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_meowskulls",
+    "name": "Meow Skulls",
+    "model": "geo/skins/shared/65cdb8ddff63.geo.json",
+    "nude": "geo/skins/shared/ff3aa7271605.geo.json",
+    "texture": "skins/jenny/ext_meowskulls/texture.png",
+    "hand": "textures/skins/jenny/ext_meowskulls/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_raventeamleaderv2",
+    "name": "Raven Team Leader",
+    "model": "geo/skins/shared/2b4c35db805e.geo.json",
+    "nude": "geo/skins/shared/bd6195bf2c6b.geo.json",
+    "texture": "skins/bia/ext_raventeamleaderv2/texture.png",
+    "hand": "textures/skins/bia/ext_raventeamleaderv2/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_1",
+    "name": "Fu Xuan",
+    "model": "geo/skins/shared/ff16cb061ee1.geo.json",
+    "nude": "geo/skins/shared/57cc47fc8f29.geo.json",
+    "texture": "skins/bia/ext_1/texture.png",
+    "hand": "textures/skins/bia/ext_1/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie",
+    "name": "Ningguang",
+    "model": "geo/skins/shared/d58c67a727cf.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_dehya",
+    "name": "Dehya",
+    "model": "geo/skins/shared/eea77fc07cd5.geo.json",
+    "nude": "geo/skins/shared/d3b644a9673c.geo.json",
+    "texture": "skins/jenny/ext_dehya/texture.png",
+    "hand": "textures/skins/jenny/ext_dehya/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_ganyu",
+    "name": "GanYu",
+    "model": "geo/skins/shared/90cceec749b4.geo.json",
+    "nude": "geo/skins/shared/9f0e1d998e2c.geo.json",
+    "texture": "skins/jenny/ext_ganyu/texture.png",
+    "hand": "textures/skins/jenny/ext_ganyu/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_klee_luna",
+    "name": "Klee",
+    "model": "geo/skins/shared/339c32333b25.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_klee_luna/texture.png",
+    "hand": "textures/skins/luna/ext_klee_luna/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_miko_jenny",
+    "name": "Yae Miko",
+    "model": "geo/skins/shared/9751737f1200.geo.json",
+    "nude": "geo/skins/shared/a847daac49a0.geo.json",
+    "texture": "skins/jenny/ext_miko_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_miko_jenny/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_hornet_hollowknight",
+    "name": "Hornet",
+    "model": "geo/skins/shared/2852d54cd5bd.geo.json",
+    "nude": "geo/skins/shared/c08d2293e426.geo.json",
+    "texture": "skins/ellie/ext_hornet_hollowknight/texture.png",
+    "hand": "textures/skins/ellie/ext_hornet_hollowknight/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_hornet_hollowknight",
+    "name": "Hornet",
+    "model": "geo/skins/shared/e4849090bd06.geo.json",
+    "nude": "geo/skins/shared/17f4f7e217a2.geo.json",
+    "texture": "skins/bia/ext_hornet_hollowknight/texture.png",
+    "hand": "textures/skins/bia/ext_hornet_hollowknight/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_cap_wearing_mita",
+    "name": "Cap-Wearing Mita",
+    "model": "geo/skins/shared/69f5cd688b27.geo.json",
+    "nude": "geo/skins/shared/ea2f9fba55b4.geo.json",
+    "texture": "skins/jenny/ext_cap_wearing_mita/texture.png",
+    "hand": "textures/skins/jenny/ext_cap_wearing_mita/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_hinata",
+    "name": "Hinata",
+    "model": "geo/skins/shared/54508566c352.geo.json",
+    "nude": "geo/skins/shared/76428a2142b5.geo.json",
+    "texture": "skins/jenny/ext_hinata/texture.png",
+    "hand": "textures/skins/jenny/ext_hinata/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_tsunadedelux",
+    "name": "Tsunade (Deluxe)",
+    "model": "geo/skins/shared/c6b255d97cb8.geo.json",
+    "nude": "geo/skins/shared/ccd09a92dc95.geo.json",
+    "texture": "skins/ellie/ext_tsunadedelux/texture.png",
+    "hand": "textures/skins/ellie/ext_tsunadedelux/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_tsunade_fix_ellie",
+    "name": "Tsunade",
+    "model": "geo/skins/shared/b0b05979c916.geo.json",
+    "nude": "geo/skins/shared/ceb86f988e5f.geo.json",
+    "texture": "skins/ellie/ext_tsunade_fix_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_tsunade_fix_ellie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_2b_1",
+    "name": "2B",
+    "model": "geo/skins/shared/65723d89e643.geo.json",
+    "nude": "geo/skins/shared/3a0f96602001.geo.json",
+    "texture": "skins/jenny/ext_2b_1/texture.png",
+    "hand": "textures/skins/jenny/ext_2b_1/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_2b_flight_module",
+    "name": "2B",
+    "model": "geo/skins/galath/ext_2b_flight_module/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_2b_flight_module/texture.png",
+    "hand": "textures/skins/galath/ext_2b_flight_module/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_2b_officer",
+    "name": "2B (Officer)",
+    "model": "geo/skins/shared/f629bc11e49a.geo.json",
+    "nude": "geo/skins/shared/9418c09e6a30.geo.json",
+    "texture": "skins/ellie/ext_2b_officer/texture.png",
+    "hand": "textures/skins/ellie/ext_2b_officer/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_2b_shinobi",
+    "name": "2B (Shinobi)",
+    "model": "geo/skins/shared/457ee60eee97.geo.json",
+    "nude": "geo/skins/shared/adf4b0583cf2.geo.json",
+    "texture": "skins/jenny/ext_2b_shinobi/texture.png",
+    "hand": "textures/skins/jenny/ext_2b_shinobi/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_nier_automata_2",
+    "name": "2B (Alt)",
+    "model": "geo/skins/jenny/ext_nier_automata_2/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_nier_automata_2/nude.geo.json",
+    "texture": "skins/jenny/ext_nier_automata_2/texture.png",
+    "hand": "textures/skins/jenny/ext_nier_automata_2/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_sakadoyamamura",
+    "name": "Sadako Yamamura",
+    "model": "geo/skins/allie/ext_sakadoyamamura/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_sakadoyamamura/texture.png",
+    "hand": "textures/skins/allie/ext_sakadoyamamura/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_haloweenie_3",
+    "name": "Halloween Jenny",
+    "model": "geo/skins/jenny/ext_haloweenie_3/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_haloweenie_3/nude.geo.json",
+    "texture": "skins/jenny/ext_haloweenie_3/texture.png",
+    "hand": "textures/skins/jenny/ext_haloweenie_3/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_bee_navi_zelda_replacer",
+    "name": "Navi",
+    "model": "geo/skins/shared/aaa0d448f7a2.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_bee_navi_zelda_replacer/texture.png",
+    "hand": "textures/skins/bee/ext_bee_navi_zelda_replacer/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_female_rambley_bia_v1_1",
+    "name": "Rambley",
+    "model": "geo/skins/shared/fa3d1c163878.geo.json",
+    "nude": "geo/skins/shared/0f264ee46ab5.geo.json",
+    "texture": "skins/bia/ext_female_rambley_bia_v1_1/texture.png",
+    "hand": "textures/skins/bia/ext_female_rambley_bia_v1_1/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_snow_doll",
+    "name": "Snow Doll",
+    "model": "geo/skins/shared/12b98a705714.geo.json",
+    "nude": "geo/skins/shared/c99ca888725a.geo.json",
+    "texture": "skins/bia/ext_snow_doll/texture.png",
+    "hand": "textures/skins/bia/ext_snow_doll/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_tsukino",
+    "name": "Usagi Tsukino",
+    "model": "geo/skins/shared/3207b3487108.geo.json",
+    "nude": "geo/skins/shared/524d6914290d.geo.json",
+    "texture": "skins/bia/ext_bia_tsukino/texture.png",
+    "hand": "textures/skins/bia/ext_bia_tsukino/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bridget_boy",
+    "name": "Bridget (Boy)",
+    "model": "geo/skins/bia/ext_bridget_boy/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_bridget_boy/nude.geo.json",
+    "texture": "skins/bia/ext_bridget_boy/texture.png",
+    "hand": "textures/skins/bia/ext_bridget_boy/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bridget_girl",
+    "name": "Bridget (Girl)",
+    "model": "geo/skins/shared/b75532f0dfd2.geo.json",
+    "nude": "geo/skins/shared/0574c98a5af4.geo.json",
+    "texture": "skins/bia/ext_bridget_girl/texture.png",
+    "hand": "textures/skins/bia/ext_bridget_girl/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_1_5_rework_chun_li_1",
+    "name": "Chun-Li",
+    "model": "geo/skins/shared/be75e927b542.geo.json",
+    "nude": "geo/skins/shared/506f45c0b674.geo.json",
+    "texture": "skins/ellie/ext_1_5_rework_chun_li_1/texture.png",
+    "hand": "textures/skins/ellie/ext_1_5_rework_chun_li_1/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_cult_of_the_lamb",
+    "name": "Cult Of The Lamb",
+    "model": "geo/skins/shared/4f1bc42157ec.geo.json",
+    "nude": "geo/skins/shared/97dacc2daf64.geo.json",
+    "texture": "skins/bia/ext_cult_of_the_lamb/texture.png",
+    "hand": "textures/skins/bia/ext_cult_of_the_lamb/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_elegg_nikke",
+    "name": "Elegg",
+    "model": "geo/skins/shared/de8e0b2dfdb2.geo.json",
+    "nude": "geo/skins/shared/310e99b5eff7.geo.json",
+    "texture": "skins/jenny/ext_elegg_nikke/texture.png",
+    "hand": "textures/skins/jenny/ext_elegg_nikke/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_fidget",
+    "name": "Fidget",
+    "model": "geo/skins/shared/b1272bc44468.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_fidget/texture.png",
+    "hand": "textures/skins/bee/ext_fidget/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_firekeeper_for_jenny",
+    "name": "Fire Keeper",
+    "model": "geo/skins/shared/89cafba8d3f3.geo.json",
+    "nude": "geo/skins/shared/08362fce1ecf.geo.json",
+    "texture": "skins/jenny/ext_firekeeper_for_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_firekeeper_for_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_forager",
+    "name": "Forager",
+    "model": "geo/skins/shared/365f1a0de747.geo.json",
+    "nude": "geo/skins/jenny/ext_forager/nude.geo.json",
+    "texture": "skins/jenny/ext_forager/texture.png",
+    "hand": "textures/skins/jenny/ext_forager/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_haydee_full_robot_v1_1",
+    "name": "Haydee (Robot)",
+    "model": "geo/skins/shared/af4aa09a0461.geo.json",
+    "nude": "geo/skins/shared/b0e1f188bda3.geo.json",
+    "texture": "skins/ellie/ext_haydee_full_robot_v1_1/texture.png",
+    "hand": "textures/skins/ellie/ext_haydee_full_robot_v1_1/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_helltaker_modeus",
+    "name": "Modeus",
+    "model": "geo/skins/shared/67aa0f09ca48.geo.json",
+    "nude": "geo/skins/shared/de2c9db6e97a.geo.json",
+    "texture": "skins/jenny/ext_helltaker_modeus/texture.png",
+    "hand": "textures/skins/jenny/ext_helltaker_modeus/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_horror_pyramid",
+    "name": "Horror Pyramid",
+    "model": "geo/skins/shared/841601249b9a.geo.json",
+    "nude": "geo/skins/ellie/ext_horror_pyramid/nude.geo.json",
+    "texture": "skins/ellie/ext_horror_pyramid/texture.png",
+    "hand": "textures/skins/ellie/ext_horror_pyramid/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_puro_v2",
+    "name": "Puro",
+    "model": "geo/skins/shared/e65cbae4204a.geo.json",
+    "nude": "geo/skins/jenny/ext_jenny_puro_v2/nude.geo.json",
+    "texture": "skins/jenny/ext_jenny_puro_v2/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_puro_v2/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_kakania",
+    "name": "Kakania",
+    "model": "geo/skins/jenny/ext_kakania/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_kakania/nude.geo.json",
+    "texture": "skins/jenny/ext_kakania/texture.png",
+    "hand": "textures/skins/jenny/ext_kakania/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_leyley_bikini",
+    "name": "Leyley (Bikini)",
+    "model": "geo/skins/shared/fa9a661460df.geo.json",
+    "nude": "geo/skins/shared/326e9421aec7.geo.json",
+    "texture": "skins/jenny/ext_leyley_bikini/texture.png",
+    "hand": "textures/skins/jenny/ext_leyley_bikini/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_leyley_casual",
+    "name": "Leyley (Casual)",
+    "model": "geo/skins/shared/39387bae92d2.geo.json",
+    "nude": "geo/skins/shared/326e9421aec7.geo.json",
+    "texture": "skins/jenny/ext_leyley_casual/texture.png",
+    "hand": "textures/skins/jenny/ext_leyley_casual/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_lneta",
+    "name": "Lneta",
+    "model": "geo/skins/shared/22a534aaeb95.geo.json",
+    "nude": "geo/skins/shared/14425ee0ac3f.geo.json",
+    "texture": "skins/jenny/ext_lneta/texture.png",
+    "hand": "textures/skins/jenny/ext_lneta/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_lneta_fixedtexture",
+    "name": "Lneta (Alt)",
+    "model": "geo/skins/shared/22a534aaeb95.geo.json",
+    "nude": "geo/skins/shared/041346971658.geo.json",
+    "texture": "skins/jenny/ext_lneta_fixedtexture/texture.png",
+    "hand": "textures/skins/jenny/ext_lneta_fixedtexture/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_meichubby",
+    "name": "Mei (Chubby)",
+    "model": "geo/skins/shared/d1864138f141.geo.json",
+    "nude": "geo/skins/shared/d0691f956395.geo.json",
+    "texture": "skins/jenny/ext_meichubby/texture.png",
+    "hand": "textures/skins/jenny/ext_meichubby/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_missc",
+    "name": "MissC",
+    "model": "geo/skins/shared/c2ac4eaba49a.geo.json",
+    "nude": "geo/skins/shared/9c7a7d3e7fcf.geo.json",
+    "texture": "skins/ellie/ext_missc/texture.png",
+    "hand": "textures/skins/ellie/ext_missc/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_noobia",
+    "name": "Noobia",
+    "model": "geo/skins/shared/10031ef4d3dd.geo.json",
+    "nude": "geo/skins/shared/096a9a82b0fb.geo.json",
+    "texture": "skins/bia/ext_noobia/texture.png",
+    "hand": "textures/skins/bia/ext_noobia/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_noobiaalt",
+    "name": "Noobia (Alt)",
+    "model": "geo/skins/shared/10031ef4d3dd.geo.json",
+    "nude": "geo/skins/shared/096a9a82b0fb.geo.json",
+    "texture": "skins/bia/ext_noobiaalt/texture.png",
+    "hand": "textures/skins/bia/ext_noobiaalt/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_ori_for_bia",
+    "name": "Ori",
+    "model": "geo/skins/bia/ext_ori_for_bia/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_ori_for_bia/nude.geo.json",
+    "texture": "skins/bia/ext_ori_for_bia/texture.png",
+    "hand": "textures/skins/bia/ext_ori_for_bia/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_fix2_0_sadako",
+    "name": "Sadako (v2)",
+    "model": "geo/skins/shared/060dbcb6f94f.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_fix2_0_sadako/texture.png",
+    "hand": "textures/skins/allie/ext_fix2_0_sadako/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_sadako",
+    "name": "Sadako",
+    "model": "geo/skins/shared/060dbcb6f94f.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_sadako/texture.png",
+    "hand": "textures/skins/allie/ext_sadako/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_slendergirl",
+    "name": "Slendergirl",
+    "model": "geo/skins/shared/1090128639e9.geo.json",
+    "nude": "geo/skins/shared/97e096f6a30b.geo.json",
+    "texture": "skins/ellie/ext_slendergirl/texture.png",
+    "hand": "textures/skins/ellie/ext_slendergirl/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_big",
+    "name": "Sylvie",
+    "model": "geo/skins/shared/aeacd649cb38.geo.json",
+    "nude": "geo/skins/shared/6abcf0dea849.geo.json",
+    "texture": "skins/bia/ext_big/texture.png",
+    "hand": "textures/skins/bia/ext_big/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_tifa_lockhart_1_5_4b_black_hair",
+    "name": "Tifa Lockhart (Black Hair)",
+    "model": "geo/skins/shared/19fd25c0d0fa.geo.json",
+    "nude": "geo/skins/shared/b2c728976aff.geo.json",
+    "texture": "skins/jenny/ext_tifa_lockhart_1_5_4b_black_hair/texture.png",
+    "hand": "textures/skins/jenny/ext_tifa_lockhart_1_5_4b_black_hair/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_twin",
+    "name": "Twin",
+    "model": "geo/skins/shared/bfdff4c4a918.geo.json",
+    "nude": "geo/skins/shared/7558b2daaedb.geo.json",
+    "texture": "skins/jenny/ext_twin/texture.png",
+    "hand": "textures/skins/jenny/ext_twin/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_zoologist_luna",
+    "name": "Zoologist",
+    "model": null,
+    "nude": null,
+    "texture": "skins/luna/ext_zoologist_luna/texture.png",
+    "hand": "textures/skins/luna/ext_zoologist_luna/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_lovander_ellie_1",
+    "name": "Lovander",
+    "model": "geo/skins/shared/35ed5b8f7178.geo.json",
+    "nude": "geo/skins/shared/c0b5976ce69c.geo.json",
+    "texture": "skins/ellie/ext_lovander_ellie_1/texture.png",
+    "hand": "textures/skins/ellie/ext_lovander_ellie_1/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_solar_flare",
+    "name": "Solar Flare",
+    "model": "geo/skins/shared/7ff0918300de.geo.json",
+    "nude": "geo/skins/shared/8862b77e7649.geo.json",
+    "texture": "skins/bia/ext_solar_flare/texture.png",
+    "hand": "textures/skins/bia/ext_solar_flare/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_koshkabia",
+    "name": "Koshka",
+    "model": "geo/skins/shared/c4c3fed9b211.geo.json",
+    "nude": "geo/skins/shared/9981283ab95c.geo.json",
+    "texture": "skins/bia/ext_koshkabia/texture.png",
+    "hand": "textures/skins/bia/ext_koshkabia/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_1_0_pokeball",
+    "name": "Pokeball",
+    "model": null,
+    "nude": null,
+    "texture": "skins/allie/ext_1_0_pokeball/texture.png",
+    "hand": "textures/skins/allie/ext_1_0_pokeball/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_1_1_beedrill",
+    "name": "Beedrill",
+    "model": "geo/skins/shared/5a2572ecbad7.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_1_1_beedrill/texture.png",
+    "hand": "textures/skins/bee/ext_1_1_beedrill/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_flareon",
+    "name": "Flareon",
+    "model": "geo/skins/shared/f95a80283a96.geo.json",
+    "nude": "geo/skins/shared/4caf06b4effb.geo.json",
+    "texture": "skins/bia/ext_bia_flareon/texture.png",
+    "hand": "textures/skins/bia/ext_bia_flareon/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_boobsaur",
+    "name": "Bulbasaur",
+    "model": "geo/skins/shared/e7a90c8397ea.geo.json",
+    "nude": "geo/skins/shared/c094c6f1b0c9.geo.json",
+    "texture": "skins/bia/ext_boobsaur/texture.png",
+    "hand": "textures/skins/bia/ext_boobsaur/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_lucariom_1_3",
+    "name": "Lucario",
+    "model": "geo/skins/shared/12966093d687.geo.json",
+    "nude": "geo/skins/shared/20d132122808.geo.json",
+    "texture": "skins/bia/ext_lucariom_1_3/texture.png",
+    "hand": "textures/skins/bia/ext_lucariom_1_3/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_whimsicott",
+    "name": "Whimsicott",
+    "model": "geo/skins/shared/6abe2add99ef.geo.json",
+    "nude": "geo/skins/shared/0652faf787e4.geo.json",
+    "texture": "skins/bia/ext_whimsicott/texture.png",
+    "hand": "textures/skins/bia/ext_whimsicott/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_charizard",
+    "name": "Charizard",
+    "model": "geo/skins/shared/1ba2b9714a08.geo.json",
+    "nude": "geo/skins/shared/4ee088bfa2e4.geo.json",
+    "texture": "skins/ellie/ext_charizard/texture.png",
+    "hand": "textures/skins/ellie/ext_charizard/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_cynthia",
+    "name": "Cynthia",
+    "model": "geo/skins/shared/2703b5534db8.geo.json",
+    "nude": "geo/skins/shared/be464919cbc0.geo.json",
+    "texture": "skins/ellie/ext_cynthia/texture.png",
+    "hand": "textures/skins/ellie/ext_cynthia/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_dr_voir",
+    "name": "Dr. Voir",
+    "model": "geo/skins/shared/144dcceac46f.geo.json",
+    "nude": "geo/skins/shared/4998d9399c3f.geo.json",
+    "texture": "skins/ellie/ext_dr_voir/texture.png",
+    "hand": "textures/skins/ellie/ext_dr_voir/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_gardcasualshiny",
+    "name": "Gardevoir (Shiny Casual)",
+    "model": "geo/skins/shared/6bd8daee1e77.geo.json",
+    "nude": "geo/skins/shared/5a628f7011a2.geo.json",
+    "texture": "skins/ellie/ext_gardcasualshiny/texture.png",
+    "hand": "textures/skins/ellie/ext_gardcasualshiny/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_gardevoir",
+    "name": "Gardevoir",
+    "model": "geo/skins/shared/22812d1146db.geo.json",
+    "nude": "geo/skins/shared/5a628f7011a2.geo.json",
+    "texture": "skins/ellie/ext_gardevoir/texture.png",
+    "hand": "textures/skins/ellie/ext_gardevoir/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_pheromosa_ellie",
+    "name": "Pheromosa",
+    "model": "geo/skins/shared/f58b09568a6f.geo.json",
+    "nude": "geo/skins/shared/745007dfa1da.geo.json",
+    "texture": "skins/ellie/ext_pheromosa_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_pheromosa_ellie/hand.png"
+  },
+  {
+    "type": "goblin",
+    "id": "ext_pikachu_goblin",
+    "name": "Pikachu",
+    "model": "geo/skins/goblin/ext_pikachu_goblin/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/goblin/ext_pikachu_goblin/texture.png",
+    "hand": "textures/skins/goblin/ext_pikachu_goblin/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_3_4_hexmaniac",
+    "name": "Hex Maniac",
+    "model": "geo/skins/allie/ext_3_4_hexmaniac/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_3_4_hexmaniac/texture.png",
+    "hand": "textures/skins/allie/ext_3_4_hexmaniac/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_team_skull",
+    "name": "Team Skull",
+    "model": "geo/skins/shared/bea8a8ff32e8.geo.json",
+    "nude": "geo/skins/shared/a44272226dc0.geo.json",
+    "texture": "skins/jenny/ext_team_skull/texture.png",
+    "hand": "textures/skins/jenny/ext_team_skull/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fixv2_ada_wong",
+    "name": "Ada Wong",
+    "model": "geo/skins/shared/b0878184a740.geo.json",
+    "nude": "geo/skins/shared/afa847a22f5b.geo.json",
+    "texture": "skins/jenny/ext_fixv2_ada_wong/texture.png",
+    "hand": "textures/skins/jenny/ext_fixv2_ada_wong/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_1_6_dimitrescu_ellie",
+    "name": "Lady Dimitrescu",
+    "model": "geo/skins/shared/f5e298dab42e.geo.json",
+    "nude": "geo/skins/shared/be65d75e6bc0.geo.json",
+    "texture": "skins/ellie/ext_1_6_dimitrescu_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_1_6_dimitrescu_ellie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_dimetrescu",
+    "name": "Lady Dimitrescu (Alt)",
+    "model": "geo/skins/shared/0378a5045165.geo.json",
+    "nude": "geo/skins/shared/74c59be75164.geo.json",
+    "texture": "skins/ellie/ext_dimetrescu/texture.png",
+    "hand": "textures/skins/ellie/ext_dimetrescu/hand.png"
+  },
+  {
+    "type": "slime",
+    "id": "ext_scp_999",
+    "name": "SCP",
+    "model": "geo/skins/shared/b8e43f056be7.geo.json",
+    "nude": "geo/skins/shared/c2287c14b606.geo.json",
+    "texture": "skins/slime/ext_scp_999/texture.png",
+    "hand": "textures/skins/slime/ext_scp_999/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_scp_1471_a",
+    "name": "SCP-1471-A",
+    "model": "geo/skins/shared/45f5965c2480.geo.json",
+    "nude": "geo/skins/shared/b0fe6835a299.geo.json",
+    "texture": "skins/bia/ext_scp_1471_a/texture.png",
+    "hand": "textures/skins/bia/ext_scp_1471_a/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_rouge_bia",
+    "name": "Rouge",
+    "model": "geo/skins/shared/9a36eeb5decc.geo.json",
+    "nude": "geo/skins/shared/85d8683ad0f8.geo.json",
+    "texture": "skins/bia/ext_rouge_bia/texture.png",
+    "hand": "textures/skins/bia/ext_rouge_bia/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_rouge_ellie",
+    "name": "Rouge",
+    "model": "geo/skins/shared/401194596895.geo.json",
+    "nude": "geo/skins/shared/e2d99e618820.geo.json",
+    "texture": "skins/ellie/ext_rouge_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_rouge_ellie/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_rougethebat",
+    "name": "Rouge the Bat",
+    "model": "geo/skins/shared/f512da05a36a.geo.json",
+    "nude": "geo/skins/shared/141e43c649dd.geo.json",
+    "texture": "skins/bia/ext_rougethebat/texture.png",
+    "hand": "textures/skins/bia/ext_rougethebat/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_tails_bia",
+    "name": "Tails",
+    "model": "geo/skins/shared/1cee41f6320d.geo.json",
+    "nude": "geo/skins/shared/4de192dfdafb.geo.json",
+    "texture": "skins/bia/ext_tails_bia/texture.png",
+    "hand": "textures/skins/bia/ext_tails_bia/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_aayla_secura",
+    "name": "Aayla Secura",
+    "model": "geo/skins/shared/ee6bcd7ccabf.geo.json",
+    "nude": "geo/skins/shared/1b8cd22cd9f0.geo.json",
+    "texture": "skins/jenny/ext_aayla_secura/texture.png",
+    "hand": "textures/skins/jenny/ext_aayla_secura/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_ahsoka",
+    "name": "Ahsoka",
+    "model": "geo/skins/shared/5a0d56db2b01.geo.json",
+    "nude": "geo/skins/shared/cdc4220a54dc.geo.json",
+    "texture": "skins/bia/ext_ahsoka/texture.png",
+    "hand": "textures/skins/bia/ext_ahsoka/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_goomba_hoodless_version",
+    "name": "Goomba (Hoodless)",
+    "model": "geo/skins/shared/f2dbb8b860cc.geo.json",
+    "nude": "geo/skins/shared/3c6bdc29b119.geo.json",
+    "texture": "skins/bia/ext_goomba_hoodless_version/texture.png",
+    "hand": "textures/skins/bia/ext_goomba_hoodless_version/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_lahla_assets",
+    "name": "Lahla",
+    "model": "geo/skins/shared/c9e47213cb45.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_lahla_assets/texture.png",
+    "hand": "textures/skins/bee/ext_lahla_assets/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_boosette",
+    "name": "Boosette",
+    "model": "geo/skins/shared/63e19f2cf8bb.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_boosette/texture.png",
+    "hand": "textures/skins/galath/ext_boosette/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_1_5_shorhair_bowsette",
+    "name": "Bowsette (Short Hair)",
+    "model": "geo/skins/shared/20d9eef2731f.geo.json",
+    "nude": "geo/skins/shared/c8b8ab996eba.geo.json",
+    "texture": "skins/jenny/ext_1_5_shorhair_bowsette/texture.png",
+    "hand": "textures/skins/jenny/ext_1_5_shorhair_bowsette/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_shygal_ver_2",
+    "name": "Shy Gal (v2)",
+    "model": "geo/skins/shared/20471b79b698.geo.json",
+    "nude": "geo/skins/shared/62fc77fe52eb.geo.json",
+    "texture": "skins/ellie/ext_shygal_ver_2/texture.png",
+    "hand": "textures/skins/ellie/ext_shygal_ver_2/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_koopa",
+    "name": "Koopa",
+    "model": "geo/skins/shared/4d48aa2e0baa.geo.json",
+    "nude": "geo/skins/shared/8d71cb301666.geo.json",
+    "texture": "skins/jenny/ext_koopa/texture.png",
+    "hand": "textures/skins/jenny/ext_koopa/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_peach",
+    "name": "Princess Peach",
+    "model": "geo/skins/shared/3696ae3b6cc3.geo.json",
+    "nude": "geo/skins/shared/02fdd5f01ef6.geo.json",
+    "texture": "skins/jenny/ext_jenny_peach/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_peach/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_lakitu",
+    "name": "Lakitu",
+    "model": "geo/skins/shared/db46efd80ed4.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_lakitu/texture.png",
+    "hand": "textures/skins/allie/ext_lakitu/hand.png"
+  },
+  {
+    "type": "slime",
+    "id": "ext_slime_koopa_alt",
+    "name": "Koopa (Alt)",
+    "model": "geo/skins/shared/b327b436b2c7.geo.json",
+    "nude": "geo/skins/shared/925c0c33e107.geo.json",
+    "texture": "skins/slime/ext_slime_koopa_alt/texture.png",
+    "hand": "textures/skins/slime/ext_slime_koopa_alt/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_temmie",
+    "name": "Temmie",
+    "model": "geo/skins/shared/7aea7fb5d9a3.geo.json",
+    "nude": "geo/skins/shared/f1f06c8bcb46.geo.json",
+    "texture": "skins/bia/ext_temmie/texture.png",
+    "hand": "textures/skins/bia/ext_temmie/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_female_asriel",
+    "name": "Asriel",
+    "model": "geo/skins/shared/7240fad6a7dd.geo.json",
+    "nude": "geo/skins/shared/cdf7c04c2996.geo.json",
+    "texture": "skins/bia/ext_female_asriel/texture.png",
+    "hand": "textures/skins/bia/ext_female_asriel/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_torielclassic",
+    "name": "Toriel (Classic)",
+    "model": "geo/skins/shared/9283372dc433.geo.json",
+    "nude": "geo/skins/shared/bb26f4c424d6.geo.json",
+    "texture": "skins/ellie/ext_torielclassic/texture.png",
+    "hand": "textures/skins/ellie/ext_torielclassic/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_toriel_delux",
+    "name": "Toriel (Deluxe)",
+    "model": "geo/skins/shared/9ffb0ba7da4e.geo.json",
+    "nude": "geo/skins/shared/a4c28ee2aba0.geo.json",
+    "texture": "skins/ellie/ext_toriel_delux/texture.png",
+    "hand": "textures/skins/ellie/ext_toriel_delux/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_toriellie",
+    "name": "Toriel",
+    "model": "geo/skins/shared/50a36617e005.geo.json",
+    "nude": "geo/skins/shared/4b555be7e817.geo.json",
+    "texture": "skins/ellie/ext_toriellie/texture.png",
+    "hand": "textures/skins/ellie/ext_toriellie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_chara",
+    "name": "Chara",
+    "model": "geo/skins/shared/edeec04940a2.geo.json",
+    "nude": "geo/skins/shared/1c80382c2f46.geo.json",
+    "texture": "skins/jenny/ext_chara/texture.png",
+    "hand": "textures/skins/jenny/ext_chara/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_chara_2",
+    "name": "Chara (Alt)",
+    "model": "geo/skins/shared/ac6fd103da36.geo.json",
+    "nude": "geo/skins/shared/1c80382c2f46.geo.json",
+    "texture": "skins/jenny/ext_chara_2/texture.png",
+    "hand": "textures/skins/jenny/ext_chara_2/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_frisk_jenny",
+    "name": "Frisk",
+    "model": "geo/skins/shared/67aa0f09ca48.geo.json",
+    "nude": "geo/skins/shared/f8dcb2fc6f6c.geo.json",
+    "texture": "skins/jenny/ext_frisk_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_frisk_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_maffet",
+    "name": "Muffet",
+    "model": "geo/skins/shared/65355033cbc6.geo.json",
+    "nude": "geo/skins/shared/0d14470bfcba.geo.json",
+    "texture": "skins/jenny/ext_maffet/texture.png",
+    "hand": "textures/skins/jenny/ext_maffet/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_susie_futa",
+    "name": "Susie (Futa)",
+    "model": "geo/skins/shared/a38926be5a0c.geo.json",
+    "nude": "geo/skins/shared/b9216ca21ee9.geo.json",
+    "texture": "skins/jenny/ext_susie_futa/texture.png",
+    "hand": "textures/skins/jenny/ext_susie_futa/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_suzie",
+    "name": "Suzie",
+    "model": "geo/skins/shared/a38926be5a0c.geo.json",
+    "nude": "geo/skins/shared/5acf7b8e160c.geo.json",
+    "texture": "skins/jenny/ext_suzie/texture.png",
+    "hand": "textures/skins/jenny/ext_suzie/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_ellen_joe",
+    "name": "Ellen Joe",
+    "model": "geo/skins/shared/bf242201ab09.geo.json",
+    "nude": "geo/skins/shared/d8e0ce6ae4f6.geo.json",
+    "texture": "skins/bia/ext_ellen_joe/texture.png",
+    "hand": "textures/skins/bia/ext_ellen_joe/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_ellen",
+    "name": "Ellen",
+    "model": "geo/skins/shared/5922acf4914e.geo.json",
+    "nude": "geo/skins/shared/cc921452f816.geo.json",
+    "texture": "skins/jenny/ext_ellen/texture.png",
+    "hand": "textures/skins/jenny/ext_ellen/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_nicole",
+    "name": "Nicole",
+    "model": "geo/skins/shared/0e0729a71131.geo.json",
+    "nude": "geo/skins/shared/42f57fa51231.geo.json",
+    "texture": "skins/jenny/ext_nicole/texture.png",
+    "hand": "textures/skins/jenny/ext_nicole/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_1_3_default_brazilian_miku_1",
+    "name": "Brazilian Miku",
+    "model": "geo/skins/shared/30639b7b2759.geo.json",
+    "nude": "geo/skins/shared/940be5091bf1.geo.json",
+    "texture": "skins/ellie/ext_1_3_default_brazilian_miku_1/texture.png",
+    "hand": "textures/skins/ellie/ext_1_3_default_brazilian_miku_1/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_alien",
+    "name": "Alien",
+    "model": "geo/skins/shared/998ecbea3034.geo.json",
+    "nude": "geo/skins/shared/5f8aba0a34c1.geo.json",
+    "texture": "skins/bia/ext_alien/texture.png",
+    "hand": "textures/skins/bia/ext_alien/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_amber_green_new_jenny",
+    "name": "Amber Green",
+    "model": "geo/skins/shared/3c595510382d.geo.json",
+    "nude": "geo/skins/shared/92f9d628258f.geo.json",
+    "texture": "skins/jenny/ext_amber_green_new_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_amber_green_new_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_android_18_a",
+    "name": "Android 18 (A)",
+    "model": "geo/skins/jenny/ext_android_18_a/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_android_18_a/nude.geo.json",
+    "texture": "skins/jenny/ext_android_18_a/texture.png",
+    "hand": "textures/skins/jenny/ext_android_18_a/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_asuna_v1_jenny",
+    "name": "Asuna",
+    "model": "geo/skins/shared/bbacc3551432.geo.json",
+    "nude": "geo/skins/shared/b255b889e1da.geo.json",
+    "texture": "skins/jenny/ext_asuna_v1_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_asuna_v1_jenny/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_reskin_v2_1",
+    "name": "Bia (Reskin)",
+    "model": "geo/skins/shared/4ae7f77ce624.geo.json",
+    "nude": "geo/skins/shared/50863867eb98.geo.json",
+    "texture": "skins/bia/ext_bia_reskin_v2_1/texture.png",
+    "hand": "textures/skins/bia/ext_bia_reskin_v2_1/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_elegg_v2_jenny",
+    "name": "Elegg (v2)",
+    "model": "geo/skins/shared/9d555abbd090.geo.json",
+    "nude": "geo/skins/shared/777a5dc75a0c.geo.json",
+    "texture": "skins/jenny/ext_elegg_v2_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_elegg_v2_jenny/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_odyssey_cow_girl",
+    "name": "Ellie Odyssey (Cowgirl)",
+    "model": "geo/skins/shared/e5c7b9db0534.geo.json",
+    "nude": "geo/skins/shared/27cf0ca3c631.geo.json",
+    "texture": "skins/ellie/ext_ellie_odyssey_cow_girl/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_odyssey_cow_girl/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_odisey",
+    "name": "Ellie Odyssey",
+    "model": "geo/skins/shared/d37b560ba367.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_odisey/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_odisey/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_odisey/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fionna_jenny",
+    "name": "Fionna",
+    "model": "geo/skins/shared/4c18014262ee.geo.json",
+    "nude": "geo/skins/shared/4f18299251a3.geo.json",
+    "texture": "skins/jenny/ext_fionna_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_fionna_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_grace_christmas_version",
+    "name": "Grace (Christmas)",
+    "model": "geo/skins/shared/49cf535ed83c.geo.json",
+    "nude": "geo/skins/shared/80e399dbca37.geo.json",
+    "texture": "skins/jenny/ext_grace_christmas_version/texture.png",
+    "hand": "textures/skins/jenny/ext_grace_christmas_version/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_gris",
+    "name": "Gris",
+    "model": "geo/skins/shared/311656e91cac.geo.json",
+    "nude": "geo/skins/shared/a6ad4978eec9.geo.json",
+    "texture": "skins/bia/ext_gris/texture.png",
+    "hand": "textures/skins/bia/ext_gris/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_huinaottoasta",
+    "name": "Huina",
+    "model": "geo/skins/shared/7be44154021c.geo.json",
+    "nude": "geo/skins/shared/b631318e72c4.geo.json",
+    "texture": "skins/ellie/ext_huinaottoasta/texture.png",
+    "hand": "textures/skins/ellie/ext_huinaottoasta/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_isha_for_bia",
+    "name": "Isha",
+    "model": "geo/skins/shared/9e9d34dba4bb.geo.json",
+    "nude": "geo/skins/shared/eb17efdab2ac.geo.json",
+    "texture": "skins/bia/ext_isha_for_bia/texture.png",
+    "hand": "textures/skins/bia/ext_isha_for_bia/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_belle",
+    "name": "Jenny Belle",
+    "model": "geo/skins/jenny/ext_jenny_belle/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_jenny_belle/nude.geo.json",
+    "texture": "skins/jenny/ext_jenny_belle/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_belle/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_kit_gameoverse_bia",
+    "name": "Kit (Gameoverse)",
+    "model": "geo/skins/shared/a86eb55c112a.geo.json",
+    "nude": "geo/skins/bia/ext_kit_gameoverse_bia/nude.geo.json",
+    "texture": "skins/bia/ext_kit_gameoverse_bia/texture.png",
+    "hand": "textures/skins/bia/ext_kit_gameoverse_bia/hand.png"
+  },
+  {
+    "type": "slime",
+    "id": "ext_magma",
+    "name": "Magma",
+    "model": "geo/skins/shared/25e25f342701.geo.json",
+    "nude": "geo/skins/shared/761a6b4d766c.geo.json",
+    "texture": "skins/slime/ext_magma/texture.png",
+    "hand": "textures/skins/slime/ext_magma/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_mimi_sentry_jenny",
+    "name": "Mimi Sentry",
+    "model": "geo/skins/shared/bc9a0f05a976.geo.json",
+    "nude": "geo/skins/shared/f1043d1870e4.geo.json",
+    "texture": "skins/jenny/ext_mimi_sentry_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_mimi_sentry_jenny/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_mimi_for_bia",
+    "name": "Mimi (2)",
+    "model": "geo/skins/shared/37bd0b6469df.geo.json",
+    "nude": "geo/skins/shared/3c519f805452.geo.json",
+    "texture": "skins/bia/ext_mimi_for_bia/texture.png",
+    "hand": "textures/skins/bia/ext_mimi_for_bia/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_n_time",
+    "name": "N-Time",
+    "model": "geo/skins/shared/5426ced234dc.geo.json",
+    "nude": "geo/skins/shared/0b41deb28eeb.geo.json",
+    "texture": "skins/jenny/ext_n_time/texture.png",
+    "hand": "textures/skins/jenny/ext_n_time/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_snowwoman",
+    "name": "Snowwoman",
+    "model": "geo/skins/shared/8ae50f28eabc.geo.json",
+    "nude": "geo/skins/shared/e4ca06a66e73.geo.json",
+    "texture": "skins/jenny/ext_snowwoman/texture.png",
+    "hand": "textures/skins/jenny/ext_snowwoman/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_solar_flare_for_jenny",
+    "name": "Solar Flare",
+    "model": "geo/skins/shared/056f542dce09.geo.json",
+    "nude": "geo/skins/shared/56ba3d7d03d6.geo.json",
+    "texture": "skins/jenny/ext_solar_flare_for_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_solar_flare_for_jenny/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_big_2",
+    "name": "Nahida",
+    "model": "geo/skins/shared/aa3652b4142a.geo.json",
+    "nude": "geo/skins/shared/985e4f6816a1.geo.json",
+    "texture": "skins/bia/ext_big_2/texture.png",
+    "hand": "textures/skins/bia/ext_big_2/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_undy_free",
+    "name": "Undyne",
+    "model": "geo/skins/shared/bad842de0d48.geo.json",
+    "nude": "geo/skins/shared/b81ae9268850.geo.json",
+    "texture": "skins/jenny/ext_undy_free/texture.png",
+    "hand": "textures/skins/jenny/ext_undy_free/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_bee",
+    "name": "Bee (Alt)",
+    "model": "geo/skins/shared/3a1131f16f50.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_bee/texture.png",
+    "hand": "textures/skins/bee/ext_bee/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_2",
+    "name": "Ellie",
+    "model": "geo/skins/shared/7d96088980a0.geo.json",
+    "nude": "geo/skins/shared/b3c6678230af.geo.json",
+    "texture": "skins/ellie/ext_ellie_2/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_2/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_galath",
+    "name": "Galath (Alt)",
+    "model": "geo/skins/shared/69b55f3461cb.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_galath/texture.png",
+    "hand": "textures/skins/galath/ext_galath/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_2",
+    "name": "Bia (Var 2)",
+    "model": "geo/skins/shared/707c7b2fabcd.geo.json",
+    "nude": "geo/skins/shared/e44c9bc2b453.geo.json",
+    "texture": "skins/bia/ext_bia_var_2/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_2/hand.png"
+  },
+  {
+    "type": "goblin",
+    "id": "ext_goblin",
+    "name": "Goblin (Alt)",
+    "model": "geo/skins/goblin/ext_goblin/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/goblin/ext_goblin/texture.png",
+    "hand": "textures/skins/goblin/ext_goblin/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny",
+    "name": "Jenny (Alt)",
+    "model": "geo/skins/shared/33636eadd865.geo.json",
+    "nude": "geo/skins/shared/f4ea2e467708.geo.json",
+    "texture": "skins/jenny/ext_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_3",
+    "name": "Bia (Var 3)",
+    "model": "geo/skins/shared/62581d200a9d.geo.json",
+    "nude": "geo/skins/shared/d104b2281e8f.geo.json",
+    "texture": "skins/bia/ext_bia_var_3/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_3/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_6",
+    "name": "Bia (Var 6)",
+    "model": "geo/skins/shared/866f31062eed.geo.json",
+    "nude": "geo/skins/shared/d09ce78671bd.geo.json",
+    "texture": "skins/bia/ext_bia_var_6/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_6/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_2",
+    "name": "Jenny (Var 2)",
+    "model": "geo/skins/shared/1bae5f297f14.geo.json",
+    "nude": "geo/skins/shared/749e4e3405b2.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_2/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_2/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_bee_var_2",
+    "name": "Bee (Var 2)",
+    "model": "geo/skins/shared/ae26d7b11369.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_bee_var_2/texture.png",
+    "hand": "textures/skins/bee/ext_bee_var_2/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_cat",
+    "name": "Luna",
+    "model": "geo/skins/shared/9b207f233ea6.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_cat/texture.png",
+    "hand": "textures/skins/luna/ext_cat/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_2",
+    "name": "Ellie (Var 2)",
+    "model": "geo/skins/shared/f213674d3e03.geo.json",
+    "nude": "geo/skins/shared/399f019e9bdf.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_2/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_2/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_9",
+    "name": "Bia (Var 9)",
+    "model": "geo/skins/shared/244ac445320f.geo.json",
+    "nude": "geo/skins/shared/1583ffb15010.geo.json",
+    "texture": "skins/bia/ext_bia_var_9/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_9/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_4",
+    "name": "Jenny (Var 4)",
+    "model": "geo/skins/shared/8c915243ce20.geo.json",
+    "nude": "geo/skins/shared/a5cd9d337dd1.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_4/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_4/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_6",
+    "name": "Jenny (Var 6)",
+    "model": "geo/skins/shared/1cf109fa6fd5.geo.json",
+    "nude": "geo/skins/shared/f622229fbf7a.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_6/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_6/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_4",
+    "name": "Ellie (Var 4)",
+    "model": "geo/skins/shared/5b8904b37564.geo.json",
+    "nude": "geo/skins/shared/0d9c268d2e3e.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_4/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_4/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_6",
+    "name": "Ellie (Var 6)",
+    "model": "geo/skins/ellie/ext_ellie_var_6/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_var_6/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_6/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_6/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_11",
+    "name": "Bia (Var 11)",
+    "model": "geo/skins/shared/f5853f4e4219.geo.json",
+    "nude": "geo/skins/shared/c8ebc966c21f.geo.json",
+    "texture": "skins/bia/ext_bia_var_11/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_11/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_7",
+    "name": "Jenny (Var 7)",
+    "model": "geo/skins/shared/52285f98199a.geo.json",
+    "nude": "geo/skins/shared/6b60a9582085.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_7/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_7/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_12",
+    "name": "Bia (Var 12)",
+    "model": "geo/skins/bia/ext_bia_var_12/dressed.geo.json",
+    "nude": "geo/skins/shared/41550406e062.geo.json",
+    "texture": "skins/bia/ext_bia_var_12/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_12/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_13",
+    "name": "Bia (Var 13)",
+    "model": "geo/skins/shared/57a777167f62.geo.json",
+    "nude": "geo/skins/shared/9b8c837c4469.geo.json",
+    "texture": "skins/bia/ext_bia_var_13/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_13/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_14",
+    "name": "Bia (Var 14)",
+    "model": "geo/skins/shared/9a2e28e37f35.geo.json",
+    "nude": "geo/skins/shared/739353265eaa.geo.json",
+    "texture": "skins/bia/ext_bia_var_14/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_14/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_7",
+    "name": "Ellie (Var 7)",
+    "model": "geo/skins/shared/3f52247dbbfe.geo.json",
+    "nude": "geo/skins/shared/69795a8c52bf.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_7/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_7/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_15",
+    "name": "Bia (Var 15)",
+    "model": "geo/skins/bia/ext_bia_var_15/dressed.geo.json",
+    "nude": "geo/skins/shared/a94cf4dea0de.geo.json",
+    "texture": "skins/bia/ext_bia_var_15/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_15/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_9",
+    "name": "Jenny (Var 9)",
+    "model": "geo/skins/shared/faa450ddad2b.geo.json",
+    "nude": "geo/skins/shared/295c65572424.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_9/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_9/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_10",
+    "name": "Jenny (Var 10)",
+    "model": "geo/skins/shared/dcbb80f2157d.geo.json",
+    "nude": "geo/skins/shared/d574abc82683.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_10/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_10/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_9",
+    "name": "Ellie (Var 9)",
+    "model": "geo/skins/shared/cab045feee72.geo.json",
+    "nude": "geo/skins/shared/1e1014f1b823.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_9/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_9/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_16",
+    "name": "Bia (Var 16)",
+    "model": "geo/skins/shared/f54e95a3e112.geo.json",
+    "nude": "geo/skins/shared/e0e44baf1069.geo.json",
+    "texture": "skins/bia/ext_bia_var_16/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_16/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_18",
+    "name": "Bia (Var 18)",
+    "model": "geo/skins/shared/60eb7b73fdea.geo.json",
+    "nude": "geo/skins/shared/72eae03807d8.geo.json",
+    "texture": "skins/bia/ext_bia_var_18/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_18/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_10",
+    "name": "Ellie (Var 10)",
+    "model": "geo/skins/shared/6157aefa97d7.geo.json",
+    "nude": "geo/skins/shared/34ae4a7f43f3.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_10/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_10/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_11",
+    "name": "Jenny (Var 11)",
+    "model": "geo/skins/shared/d90ce6316d9a.geo.json",
+    "nude": "geo/skins/shared/2f1220c45962.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_11/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_11/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_12",
+    "name": "Jenny (Var 12)",
+    "model": "geo/skins/shared/f40b6468dc95.geo.json",
+    "nude": "geo/skins/shared/31211d592226.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_12/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_12/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_13",
+    "name": "Jenny (Var 13)",
+    "model": "geo/skins/shared/04e44ac416b0.geo.json",
+    "nude": "geo/skins/shared/e527a5ca0800.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_13/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_13/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_19",
+    "name": "Bia (Var 19)",
+    "model": "geo/skins/shared/40401065c68b.geo.json",
+    "nude": "geo/skins/shared/47e3e4f07db4.geo.json",
+    "texture": "skins/bia/ext_bia_var_19/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_19/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_20",
+    "name": "Bia (Var 20)",
+    "model": "geo/skins/shared/3ef6c72043fb.geo.json",
+    "nude": "geo/skins/shared/1dfa8730718a.geo.json",
+    "texture": "skins/bia/ext_bia_var_20/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_20/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_23",
+    "name": "Bia (Var 23)",
+    "model": "geo/skins/shared/22b0459b0bb3.geo.json",
+    "nude": "geo/skins/shared/93f312957738.geo.json",
+    "texture": "skins/bia/ext_bia_var_23/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_23/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_15",
+    "name": "Jenny (Var 15)",
+    "model": "geo/skins/shared/3c06e44b2e2f.geo.json",
+    "nude": "geo/skins/shared/5ea49f089425.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_15/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_15/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_24",
+    "name": "Bia (Var 24)",
+    "model": "geo/skins/shared/2bf4b1aff4e1.geo.json",
+    "nude": "geo/skins/shared/22820089dd1c.geo.json",
+    "texture": "skins/bia/ext_bia_var_24/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_24/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_16",
+    "name": "Jenny (Var 16)",
+    "model": "geo/skins/shared/0e0729a71131.geo.json",
+    "nude": "geo/skins/shared/42f57fa51231.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_16/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_16/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_12",
+    "name": "Ellie (Var 12)",
+    "model": "geo/skins/shared/325244fd5f7a.geo.json",
+    "nude": "geo/skins/shared/325244fd5f7a.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_12/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_12/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_13",
+    "name": "Ellie (Var 13)",
+    "model": "geo/skins/shared/04aa489fe933.geo.json",
+    "nude": "geo/skins/shared/adc5f0220e8a.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_13/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_13/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_25",
+    "name": "Bia (Var 25)",
+    "model": "geo/skins/shared/f93dc18059b6.geo.json",
+    "nude": "geo/skins/shared/bd4d4534d278.geo.json",
+    "texture": "skins/bia/ext_bia_var_25/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_25/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_17",
+    "name": "Jenny (Var 17)",
+    "model": "geo/skins/shared/b82c6a2e633c.geo.json",
+    "nude": "geo/skins/shared/650b6b3c003c.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_17/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_17/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_26",
+    "name": "Bia (Var 26)",
+    "model": "geo/skins/shared/62197b61db64.geo.json",
+    "nude": "geo/skins/shared/665079983286.geo.json",
+    "texture": "skins/bia/ext_bia_var_26/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_26/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_18",
+    "name": "Jenny (Var 18)",
+    "model": "geo/skins/shared/77f964daa5d1.geo.json",
+    "nude": "geo/skins/shared/3e96d4835d50.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_18/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_18/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_14",
+    "name": "Ellie (Var 14)",
+    "model": "geo/skins/shared/e530dd05b469.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_var_14/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_14/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_14/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_19",
+    "name": "Jenny (Var 19)",
+    "model": "geo/skins/jenny/ext_jenny_var_19/dressed.geo.json",
+    "nude": "geo/skins/shared/7ee98d0e4bad.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_19/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_19/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_20",
+    "name": "Jenny (Var 20)",
+    "model": "geo/skins/shared/e39e7a5dfa45.geo.json",
+    "nude": "geo/skins/shared/00f1b751d507.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_20/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_20/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_15",
+    "name": "Ellie (Var 15)",
+    "model": "geo/skins/shared/785950185761.geo.json",
+    "nude": "geo/skins/shared/48472e3b53e9.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_15/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_15/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_16",
+    "name": "Ellie (Var 16)",
+    "model": "geo/skins/ellie/ext_ellie_var_16/dressed.geo.json",
+    "nude": "geo/skins/shared/1f2fa32aac13.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_16/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_16/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_21",
+    "name": "Jenny (Var 21)",
+    "model": "geo/skins/shared/ad2a5d4e5bb3.geo.json",
+    "nude": "geo/skins/shared/c61672770fef.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_21/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_21/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_22",
+    "name": "Jenny (Var 22)",
+    "model": "geo/skins/shared/bf4a1debbd12.geo.json",
+    "nude": "geo/skins/shared/90698160eb22.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_22/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_22/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_17",
+    "name": "Ellie (Var 17)",
+    "model": "geo/skins/shared/ed0a9a916463.geo.json",
+    "nude": "geo/skins/shared/f7e706d74c15.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_17/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_17/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_27",
+    "name": "Bia (Var 27)",
+    "model": "geo/skins/shared/7ff0918300de.geo.json",
+    "nude": "geo/skins/shared/aee01da378de.geo.json",
+    "texture": "skins/bia/ext_bia_var_27/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_27/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_25",
+    "name": "Jenny (Var 25)",
+    "model": "geo/skins/shared/c2579a850423.geo.json",
+    "nude": "geo/skins/shared/13f6ac39b001.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_25/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_25/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_cat_var_2",
+    "name": "Luna (Var 2)",
+    "model": "geo/skins/shared/47b78d0f70d5.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_cat_var_2/texture.png",
+    "hand": "textures/skins/luna/ext_cat_var_2/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_var_28",
+    "name": "Bia (Var 28)",
+    "model": "geo/skins/shared/b59e499a21e3.geo.json",
+    "nude": "geo/skins/shared/b59e499a21e3.geo.json",
+    "texture": "skins/bia/ext_bia_var_28/texture.png",
+    "hand": "textures/skins/bia/ext_bia_var_28/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_18",
+    "name": "Ellie (Var 18)",
+    "model": "geo/skins/shared/6a2bcfc2b8d8.geo.json",
+    "nude": "geo/skins/shared/fc819a3fb85e.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_18/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_18/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_26",
+    "name": "Jenny (Var 26)",
+    "model": "geo/skins/shared/84c1de38e28f.geo.json",
+    "nude": "geo/skins/shared/35991a79396b.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_26/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_26/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_cat_var_3",
+    "name": "Luna (Var 3)",
+    "model": "geo/skins/shared/a6a366b50db1.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_cat_var_3/texture.png",
+    "hand": "textures/skins/luna/ext_cat_var_3/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_27",
+    "name": "Jenny (Var 27)",
+    "model": "geo/skins/shared/d3ebc8ac6867.geo.json",
+    "nude": "geo/skins/shared/7d2306511243.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_27/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_27/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_28",
+    "name": "Jenny (Var 28)",
+    "model": "geo/skins/shared/63fb3a4cb757.geo.json",
+    "nude": "geo/skins/shared/012121d37eaf.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_28/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_28/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_19",
+    "name": "Ellie (Var 19)",
+    "model": "geo/skins/shared/039ad9d83985.geo.json",
+    "nude": "geo/skins/shared/8976fd124b5f.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_19/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_19/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_29",
+    "name": "Jenny (Var 29)",
+    "model": "geo/skins/shared/6660c84e3655.geo.json",
+    "nude": "geo/skins/shared/60fc8eb7d176.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_29/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_29/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_energy_ball",
+    "name": "Energy Ball",
+    "model": "geo/skins/shared/64cbf2cecc23.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_energy_ball/texture.png",
+    "hand": "textures/skins/galath/ext_energy_ball/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_galath_var_2",
+    "name": "Galath (Var 2)",
+    "model": "geo/skins/shared/64cbf2cecc23.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_galath_var_2/texture.png",
+    "hand": "textures/skins/galath/ext_galath_var_2/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_20",
+    "name": "Ellie (Var 20)",
+    "model": "geo/skins/shared/1f9e97a2b6c2.geo.json",
+    "nude": "geo/skins/shared/89dcc0407525.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_20/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_20/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_30",
+    "name": "Jenny (Var 30)",
+    "model": "geo/skins/shared/e07128efeb0a.geo.json",
+    "nude": "geo/skins/shared/64b308b2e646.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_30/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_30/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_var_31",
+    "name": "Jenny (Var 31)",
+    "model": "geo/skins/shared/789e85a02789.geo.json",
+    "nude": "geo/skins/shared/ebf29214f8de.geo.json",
+    "texture": "skins/jenny/ext_jenny_var_31/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_var_31/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_21",
+    "name": "Ellie (Var 21)",
+    "model": "geo/skins/shared/ce16a40d5b54.geo.json",
+    "nude": "geo/skins/shared/3233138496a6.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_21/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_21/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_var_22",
+    "name": "Ellie (Var 22)",
+    "model": "geo/skins/shared/125267d76d7c.geo.json",
+    "nude": "geo/skins/shared/2e1297ed813c.geo.json",
+    "texture": "skins/ellie/ext_ellie_var_22/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_var_22/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_dooon",
+    "name": "Dooon",
+    "model": "geo/skins/jenny/ext_dooon/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_dooon/nude.geo.json",
+    "texture": "skins/jenny/ext_dooon/texture.png",
+    "hand": "textures/skins/jenny/ext_dooon/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_sopherina",
+    "name": "Sopherina",
+    "model": "geo/skins/luna/ext_sopherina/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_sopherina/texture.png",
+    "hand": "textures/skins/luna/ext_sopherina/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_wolffy",
+    "name": "Wolffy",
+    "model": "geo/skins/jenny/ext_wolffy/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_wolffy/nude.geo.json",
+    "texture": "skins/jenny/ext_wolffy/texture.png",
+    "hand": "textures/skins/jenny/ext_wolffy/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_3_2_hexmother",
+    "name": "Hexmother",
+    "model": "geo/skins/allie/ext_3_2_hexmother/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_3_2_hexmother/texture.png",
+    "hand": "textures/skins/allie/ext_3_2_hexmother/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_allie",
+    "name": "Allie",
+    "model": "geo/skins/allie/ext_allie/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_allie/texture.png",
+    "hand": "textures/skins/allie/ext_allie/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_made_by_shift_jm",
+    "name": "Allie (Shift JM)",
+    "model": "geo/skins/allie/ext_made_by_shift_jm/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_made_by_shift_jm/texture.png",
+    "hand": "textures/skins/allie/ext_made_by_shift_jm/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_3_2_hexmother_alt",
+    "name": "Hexmother (Alt)",
+    "model": "geo/skins/allie/ext_3_2_hexmother_alt/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_3_2_hexmother_alt/texture.png",
+    "hand": "textures/skins/allie/ext_3_2_hexmother_alt/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_angel_bee",
+    "name": "Angel Bee",
+    "model": "geo/skins/bee/ext_angel_bee/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_angel_bee/texture.png",
+    "hand": "textures/skins/bee/ext_angel_bee/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_maid_allay",
+    "name": "Maid Allay",
+    "model": "geo/skins/bee/ext_maid_allay/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_maid_allay/texture.png",
+    "hand": "textures/skins/bee/ext_maid_allay/hand.png"
+  },
+  {
+    "type": "bee",
+    "id": "ext_glqueen_rfof_2lpoisonous",
+    "name": "Queen Poisonous",
+    "model": "geo/skins/bee/ext_glqueen_rfof_2lpoisonous/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/bee/ext_glqueen_rfof_2lpoisonous/texture.png",
+    "hand": "textures/skins/bee/ext_glqueen_rfof_2lpoisonous/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_1_2_fox_bia",
+    "name": "Fox(bia)",
+    "model": "geo/skins/bia/ext_1_2_fox_bia/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_1_2_fox_bia/nude.geo.json",
+    "texture": "skins/bia/ext_1_2_fox_bia/texture.png",
+    "hand": "textures/skins/bia/ext_1_2_fox_bia/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_ai_hoshino",
+    "name": "Ai Hoshino",
+    "model": "geo/skins/bia/ext_ai_hoshino/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_ai_hoshino/nude.geo.json",
+    "texture": "skins/bia/ext_ai_hoshino/texture.png",
+    "hand": "textures/skins/bia/ext_ai_hoshino/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_antikek",
+    "name": "Antikek",
+    "model": "geo/skins/bia/ext_antikek/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_antikek/nude.geo.json",
+    "texture": "skins/bia/ext_antikek/texture.png",
+    "hand": "textures/skins/bia/ext_antikek/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_arlecchino_bia_toast",
+    "name": "Arlecchino Bia",
+    "model": "geo/skins/bia/ext_arlecchino_bia_toast/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_arlecchino_bia_toast/nude.geo.json",
+    "texture": "skins/bia/ext_arlecchino_bia_toast/texture.png",
+    "hand": "textures/skins/bia/ext_arlecchino_bia_toast/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_axolotl",
+    "name": "Axolotl",
+    "model": "geo/skins/bia/ext_axolotl/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_axolotl/nude.geo.json",
+    "texture": "skins/bia/ext_axolotl/texture.png",
+    "hand": "textures/skins/bia/ext_axolotl/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bpanda",
+    "name": "BPanda",
+    "model": null,
+    "nude": null,
+    "texture": "skins/bia/ext_bpanda/texture.png",
+    "hand": "textures/skins/bia/ext_bpanda/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_mumei_final",
+    "name": "Bia Mumei",
+    "model": "geo/skins/bia/ext_bia_mumei_final/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_bia_mumei_final/nude.geo.json",
+    "texture": "skins/bia/ext_bia_mumei_final/texture.png",
+    "hand": "textures/skins/bia/ext_bia_mumei_final/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_hu_tao_bia_toast",
+    "name": "Hu Tao Bia",
+    "model": "geo/skins/bia/ext_hu_tao_bia_toast/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_hu_tao_bia_toast/nude.geo.json",
+    "texture": "skins/bia/ext_hu_tao_bia_toast/texture.png",
+    "hand": "textures/skins/bia/ext_hu_tao_bia_toast/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_infested_bia",
+    "name": "Infested Bia",
+    "model": "geo/skins/bia/ext_infested_bia/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_infested_bia/nude.geo.json",
+    "texture": "skins/bia/ext_infested_bia/texture.png",
+    "hand": "textures/skins/bia/ext_infested_bia/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_leaf",
+    "name": "Leaf",
+    "model": "geo/skins/bia/ext_leaf/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_leaf/nude.geo.json",
+    "texture": "skins/bia/ext_leaf/texture.png",
+    "hand": "textures/skins/bia/ext_leaf/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_misaka",
+    "name": "Misaka",
+    "model": "geo/skins/bia/ext_misaka/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_misaka/nude.geo.json",
+    "texture": "skins/bia/ext_misaka/texture.png",
+    "hand": "textures/skins/bia/ext_misaka/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_nayuta_chainsaw_man",
+    "name": "Nayuta Chainsaw Man",
+    "model": "geo/skins/bia/ext_nayuta_chainsaw_man/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_nayuta_chainsaw_man/nude.geo.json",
+    "texture": "skins/bia/ext_nayuta_chainsaw_man/texture.png",
+    "hand": "textures/skins/bia/ext_nayuta_chainsaw_man/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_neco_arc",
+    "name": "Neco Arc",
+    "model": "geo/skins/bia/ext_neco_arc/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_neco_arc/nude.geo.json",
+    "texture": "skins/bia/ext_neco_arc/texture.png",
+    "hand": "textures/skins/bia/ext_neco_arc/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_peridot",
+    "name": "Peridot",
+    "model": "geo/skins/bia/ext_peridot/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_peridot/nude.geo.json",
+    "texture": "skins/bia/ext_peridot/texture.png",
+    "hand": "textures/skins/bia/ext_peridot/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_switch_dog",
+    "name": "Switch Dog",
+    "model": "geo/skins/bia/ext_switch_dog/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_switch_dog/nude.geo.json",
+    "texture": "skins/bia/ext_switch_dog/texture.png",
+    "hand": "textures/skins/bia/ext_switch_dog/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_amber_green_model",
+    "name": "Amber green",
+    "model": "geo/skins/bia/ext_amber_green_model/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_amber_green_model/nude.geo.json",
+    "texture": "skins/bia/ext_amber_green_model/texture.png",
+    "hand": "textures/skins/bia/ext_amber_green_model/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bee_outfit_for_bia",
+    "name": "Bee Outfit",
+    "model": "geo/skins/bia/ext_bee_outfit_for_bia/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_bee_outfit_for_bia/nude.geo.json",
+    "texture": "skins/bia/ext_bee_outfit_for_bia/texture.png",
+    "hand": "textures/skins/bia/ext_bee_outfit_for_bia/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_chica",
+    "name": "Chica",
+    "model": "geo/skins/bia/ext_chica/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_chica/nude.geo.json",
+    "texture": "skins/bia/ext_chica/texture.png",
+    "hand": "textures/skins/bia/ext_chica/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_chuchu_assets",
+    "name": "Chuchu",
+    "model": "geo/skins/bia/ext_chuchu_assets/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_chuchu_assets/nude.geo.json",
+    "texture": "skins/bia/ext_chuchu_assets/texture.png",
+    "hand": "textures/skins/bia/ext_chuchu_assets/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_circus_baby",
+    "name": "Circus Baby",
+    "model": null,
+    "nude": null,
+    "texture": "skins/ellie/ext_ellie_circus_baby/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_circus_baby/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_v2_umbreon",
+    "name": "Umbreon",
+    "model": "geo/skins/ellie/ext_v2_umbreon/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_v2_umbreon/nude.geo.json",
+    "texture": "skins/ellie/ext_v2_umbreon/texture.png",
+    "hand": "textures/skins/ellie/ext_v2_umbreon/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_bremerton",
+    "name": "Bremerton",
+    "model": null,
+    "nude": null,
+    "texture": "skins/ellie/ext_bremerton/texture.png",
+    "hand": "textures/skins/ellie/ext_bremerton/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_bunny_outifit_ellie_and_eliot",
+    "name": "Bunny Outfit Ellie and Eliot",
+    "model": "geo/skins/ellie/ext_bunny_outifit_ellie_and_eliot/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_bunny_outifit_ellie_and_eliot/nude.geo.json",
+    "texture": "skins/ellie/ext_bunny_outifit_ellie_and_eliot/texture.png",
+    "hand": "textures/skins/ellie/ext_bunny_outifit_ellie_and_eliot/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_charizard_ellie",
+    "name": "Charizard ellie",
+    "model": "geo/skins/ellie/ext_charizard_ellie/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_charizard_ellie/nude.geo.json",
+    "texture": "skins/ellie/ext_charizard_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_charizard_ellie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_classic_ellie",
+    "name": "Classic Ellie",
+    "model": "geo/skins/ellie/ext_classic_ellie/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_classic_ellie/nude.geo.json",
+    "texture": "skins/ellie/ext_classic_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_classic_ellie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_circus_baby_alt",
+    "name": "Ellie circus baby (Alt)",
+    "model": "geo/skins/ellie/ext_ellie_circus_baby_alt/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_circus_baby_alt/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_circus_baby_alt/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_circus_baby_alt/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_icequeen",
+    "name": "IceQueen",
+    "model": "geo/skins/ellie/ext_icequeen/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_icequeen/nude.geo.json",
+    "texture": "skins/ellie/ext_icequeen/texture.png",
+    "hand": "textures/skins/ellie/ext_icequeen/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_kaguya",
+    "name": "Kaguya",
+    "model": "geo/skins/ellie/ext_kaguya/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_kaguya/nude.geo.json",
+    "texture": "skins/ellie/ext_kaguya/texture.png",
+    "hand": "textures/skins/ellie/ext_kaguya/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_less_clothes_means_less",
+    "name": "Less clothes means less",
+    "model": "geo/skins/ellie/ext_less_clothes_means_less/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_less_clothes_means_less/nude.geo.json",
+    "texture": "skins/ellie/ext_less_clothes_means_less/texture.png",
+    "hand": "textures/skins/ellie/ext_less_clothes_means_less/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_makima_ellie",
+    "name": "Makima Ellie",
+    "model": "geo/skins/ellie/ext_makima_ellie/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_makima_ellie/nude.geo.json",
+    "texture": "skins/ellie/ext_makima_ellie/texture.png",
+    "hand": "textures/skins/ellie/ext_makima_ellie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_makima_ellie_toast",
+    "name": "Makima Ellie",
+    "model": "geo/skins/ellie/ext_makima_ellie_toast/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_makima_ellie_toast/nude.geo.json",
+    "texture": "skins/ellie/ext_makima_ellie_toast/texture.png",
+    "hand": "textures/skins/ellie/ext_makima_ellie_toast/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_robin_one_piece",
+    "name": "Robin One Piece",
+    "model": "geo/skins/ellie/ext_robin_one_piece/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_robin_one_piece/nude.geo.json",
+    "texture": "skins/ellie/ext_robin_one_piece/texture.png",
+    "hand": "textures/skins/ellie/ext_robin_one_piece/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_stocking",
+    "name": "Stocking",
+    "model": "geo/skins/ellie/ext_stocking/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_stocking/nude.geo.json",
+    "texture": "skins/ellie/ext_stocking/texture.png",
+    "hand": "textures/skins/ellie/ext_stocking/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_uzuna_shika_2025",
+    "name": "Uzuna Shika 2025",
+    "model": "geo/skins/ellie/ext_uzuna_shika_2025/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_uzuna_shika_2025/nude.geo.json",
+    "texture": "skins/ellie/ext_uzuna_shika_2025/texture.png",
+    "hand": "textures/skins/ellie/ext_uzuna_shika_2025/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_yayoi_kusakabe_v",
+    "name": "Yayoi Kusakabe",
+    "model": "geo/skins/ellie/ext_yayoi_kusakabe_v/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_yayoi_kusakabe_v/nude.geo.json",
+    "texture": "skins/ellie/ext_yayoi_kusakabe_v/texture.png",
+    "hand": "textures/skins/ellie/ext_yayoi_kusakabe_v/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_yoruichi",
+    "name": "Yoruichi",
+    "model": "geo/skins/ellie/ext_yoruichi/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_yoruichi/nude.geo.json",
+    "texture": "skins/ellie/ext_yoruichi/texture.png",
+    "hand": "textures/skins/ellie/ext_yoruichi/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_arthette_model",
+    "name": "Arthette",
+    "model": "geo/skins/ellie/ext_arthette_model/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_arthette_model/nude.geo.json",
+    "texture": "skins/ellie/ext_arthette_model/texture.png",
+    "hand": "textures/skins/ellie/ext_arthette_model/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_dou",
+    "name": "Dou",
+    "model": "geo/skins/ellie/ext_dou/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_dou/nude.geo.json",
+    "texture": "skins/ellie/ext_dou/texture.png",
+    "hand": "textures/skins/ellie/ext_dou/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_no_3",
+    "name": "Ellie No. 3",
+    "model": "geo/skins/ellie/ext_ellie_no_3/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_no_3/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_no_3/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_no_3/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ellie_pharaoh_model",
+    "name": "Ellie pharaoh",
+    "model": "geo/skins/ellie/ext_ellie_pharaoh_model/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_ellie_pharaoh_model/nude.geo.json",
+    "texture": "skins/ellie/ext_ellie_pharaoh_model/texture.png",
+    "hand": "textures/skins/ellie/ext_ellie_pharaoh_model/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_haloweenie",
+    "name": "Halloweenie",
+    "model": "geo/skins/allie/ext_haloweenie/dressed.geo.json",
+    "nude": "geo/skins/allie/ext_haloweenie/nude.geo.json",
+    "texture": "skins/allie/ext_haloweenie/texture.png",
+    "hand": "textures/skins/allie/ext_haloweenie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_lapis",
+    "name": "Lapis",
+    "model": "geo/skins/ellie/ext_lapis/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_lapis/nude.geo.json",
+    "texture": "skins/ellie/ext_lapis/texture.png",
+    "hand": "textures/skins/ellie/ext_lapis/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_max_welsh_model",
+    "name": "Max welsh",
+    "model": "geo/skins/ellie/ext_max_welsh_model/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_max_welsh_model/nude.geo.json",
+    "texture": "skins/ellie/ext_max_welsh_model/texture.png",
+    "hand": "textures/skins/ellie/ext_max_welsh_model/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_ylissy_zombie_model",
+    "name": "Ylissy zombie",
+    "model": "geo/skins/ellie/ext_ylissy_zombie_model/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_ylissy_zombie_model/nude.geo.json",
+    "texture": "skins/ellie/ext_ylissy_zombie_model/texture.png",
+    "hand": "textures/skins/ellie/ext_ylissy_zombie_model/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_albedo",
+    "name": "Albedo",
+    "model": "geo/skins/ellie/ext_albedo/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_albedo/nude.geo.json",
+    "texture": "skins/ellie/ext_albedo/texture.png",
+    "hand": "textures/skins/ellie/ext_albedo/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_raiden_shogun_1_1",
+    "name": "Raiden Shogun 1.1",
+    "model": "geo/skins/galath/ext_raiden_shogun_1_1/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_raiden_shogun_1_1/texture.png",
+    "hand": "textures/skins/galath/ext_raiden_shogun_1_1/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_raven",
+    "name": "Raven",
+    "model": "geo/skins/galath/ext_raven/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_raven/texture.png",
+    "hand": "textures/skins/galath/ext_raven/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_vermeil_v1",
+    "name": "Vermeil V1",
+    "model": "geo/skins/galath/ext_vermeil_v1/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_vermeil_v1/texture.png",
+    "hand": "textures/skins/galath/ext_vermeil_v1/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_blaze_galaht",
+    "name": "Blaze Galath",
+    "model": "geo/skins/galath/ext_blaze_galaht/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_blaze_galaht/texture.png",
+    "hand": "textures/skins/galath/ext_blaze_galaht/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_1_1_blackstar",
+    "name": "BlackStar",
+    "model": "geo/skins/jenny/ext_1_1_blackstar/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_1_1_blackstar/nude.geo.json",
+    "texture": "skins/jenny/ext_1_1_blackstar/texture.png",
+    "hand": "textures/skins/jenny/ext_1_1_blackstar/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_1_1_starfire",
+    "name": "StarFire",
+    "model": "geo/skins/jenny/ext_1_1_starfire/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_1_1_starfire/nude.geo.json",
+    "texture": "skins/jenny/ext_1_1_starfire/texture.png",
+    "hand": "textures/skins/jenny/ext_1_1_starfire/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_aki",
+    "name": "Aki",
+    "model": "geo/skins/jenny/ext_aki/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_aki/nude.geo.json",
+    "texture": "skins/jenny/ext_aki/texture.png",
+    "hand": "textures/skins/jenny/ext_aki/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_ankha_cat",
+    "name": "Ankha Cat",
+    "model": "geo/skins/jenny/ext_ankha_cat/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_ankha_cat/nude.geo.json",
+    "texture": "skins/jenny/ext_ankha_cat/texture.png",
+    "hand": "textures/skins/jenny/ext_ankha_cat/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_asa_mitaka",
+    "name": "Asa Mitaka",
+    "model": "geo/skins/jenny/ext_asa_mitaka/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_asa_mitaka/nude.geo.json",
+    "texture": "skins/jenny/ext_asa_mitaka/texture.png",
+    "hand": "textures/skins/jenny/ext_asa_mitaka/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_beelzebub",
+    "name": "Beelzebub",
+    "model": "geo/skins/jenny/ext_beelzebub/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_beelzebub/nude.geo.json",
+    "texture": "skins/jenny/ext_beelzebub/texture.png",
+    "hand": "textures/skins/jenny/ext_beelzebub/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_bunny_girl",
+    "name": "Bunny Girl",
+    "model": "geo/skins/jenny/ext_bunny_girl/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_bunny_girl/nude.geo.json",
+    "texture": "skins/jenny/ext_bunny_girl/texture.png",
+    "hand": "textures/skins/jenny/ext_bunny_girl/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_calamitas",
+    "name": "Calamitas",
+    "model": "geo/skins/jenny/ext_calamitas/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_calamitas/nude.geo.json",
+    "texture": "skins/jenny/ext_calamitas/texture.png",
+    "hand": "textures/skins/jenny/ext_calamitas/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_cat_robin",
+    "name": "Cat Robin",
+    "model": "geo/skins/jenny/ext_cat_robin/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_cat_robin/nude.geo.json",
+    "texture": "skins/jenny/ext_cat_robin/texture.png",
+    "hand": "textures/skins/jenny/ext_cat_robin/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_chelgoth",
+    "name": "ChelGoth",
+    "model": "geo/skins/jenny/ext_chelgoth/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_chelgoth/nude.geo.json",
+    "texture": "skins/jenny/ext_chelgoth/texture.png",
+    "hand": "textures/skins/jenny/ext_chelgoth/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_colette_alt",
+    "name": "Colette (Alt)",
+    "model": "geo/skins/jenny/ext_colette_alt/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_colette_alt/nude.geo.json",
+    "texture": "skins/jenny/ext_colette_alt/texture.png",
+    "hand": "textures/skins/jenny/ext_colette_alt/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fenrys",
+    "name": "Fenrys",
+    "model": "geo/skins/jenny/ext_fenrys/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_fenrys/nude.geo.json",
+    "texture": "skins/jenny/ext_fenrys/texture.png",
+    "hand": "textures/skins/jenny/ext_fenrys/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fionna_alt",
+    "name": "Fionna (Alt)",
+    "model": "geo/skins/jenny/ext_fionna_alt/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_fionna_alt/nude.geo.json",
+    "texture": "skins/jenny/ext_fionna_alt/texture.png",
+    "hand": "textures/skins/jenny/ext_fionna_alt/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_furina",
+    "name": "Furina",
+    "model": "geo/skins/bia/ext_furina/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_furina/nude.geo.json",
+    "texture": "skins/bia/ext_furina/texture.png",
+    "hand": "textures/skins/bia/ext_furina/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_god_android_18",
+    "name": "God Android 18",
+    "model": "geo/skins/ellie/ext_god_android_18/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_god_android_18/nude.geo.json",
+    "texture": "skins/ellie/ext_god_android_18/texture.png",
+    "hand": "textures/skins/ellie/ext_god_android_18/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_grok_ai_jenny_mod_model",
+    "name": "Grok AI",
+    "model": "geo/skins/jenny/ext_grok_ai_jenny_mod_model/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_grok_ai_jenny_mod_model/nude.geo.json",
+    "texture": "skins/jenny/ext_grok_ai_jenny_mod_model/texture.png",
+    "hand": "textures/skins/jenny/ext_grok_ai_jenny_mod_model/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_halloween",
+    "name": "Halloween",
+    "model": "geo/skins/jenny/ext_halloween/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_halloween/nude.geo.json",
+    "texture": "skins/jenny/ext_halloween/texture.png",
+    "hand": "textures/skins/jenny/ext_halloween/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_hina_blue_archive",
+    "name": "Hina Blue Archive",
+    "model": "geo/skins/jenny/ext_hina_blue_archive/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_hina_blue_archive/nude.geo.json",
+    "texture": "skins/jenny/ext_hina_blue_archive/texture.png",
+    "hand": "textures/skins/jenny/ext_hina_blue_archive/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_i_took_it_out_of_my_head",
+    "name": "Jenny (Custom)",
+    "model": "geo/skins/jenny/ext_i_took_it_out_of_my_head/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_i_took_it_out_of_my_head/nude.geo.json",
+    "texture": "skins/jenny/ext_i_took_it_out_of_my_head/texture.png",
+    "hand": "textures/skins/jenny/ext_i_took_it_out_of_my_head/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_marie",
+    "name": "Marie",
+    "model": "geo/skins/ellie/ext_marie/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_marie/nude.geo.json",
+    "texture": "skins/ellie/ext_marie/texture.png",
+    "hand": "textures/skins/ellie/ext_marie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_memcho_jennny",
+    "name": "Memcho Jenny",
+    "model": "geo/skins/jenny/ext_memcho_jennny/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_memcho_jennny/nude.geo.json",
+    "texture": "skins/jenny/ext_memcho_jennny/texture.png",
+    "hand": "textures/skins/jenny/ext_memcho_jennny/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_millie",
+    "name": "Millie",
+    "model": "geo/skins/bia/ext_millie/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_millie/nude.geo.json",
+    "texture": "skins/bia/ext_millie/texture.png",
+    "hand": "textures/skins/bia/ext_millie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_n_time_alt",
+    "name": "N time (Alt)",
+    "model": "geo/skins/jenny/ext_n_time_alt/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_n_time_alt/nude.geo.json",
+    "texture": "skins/jenny/ext_n_time_alt/texture.png",
+    "hand": "textures/skins/jenny/ext_n_time_alt/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_pyra",
+    "name": "Pyra",
+    "model": "geo/skins/jenny/ext_pyra/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_pyra/nude.geo.json",
+    "texture": "skins/jenny/ext_pyra/texture.png",
+    "hand": "textures/skins/jenny/ext_pyra/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_raiju",
+    "name": "Raiju",
+    "model": "geo/skins/jenny/ext_raiju/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_raiju/nude.geo.json",
+    "texture": "skins/jenny/ext_raiju/texture.png",
+    "hand": "textures/skins/jenny/ext_raiju/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_raphtalia",
+    "name": "Raphtalia",
+    "model": "geo/skins/jenny/ext_raphtalia/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_raphtalia/nude.geo.json",
+    "texture": "skins/jenny/ext_raphtalia/texture.png",
+    "hand": "textures/skins/jenny/ext_raphtalia/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_rin_tohsaka",
+    "name": "Rin Tohsaka",
+    "model": "geo/skins/jenny/ext_rin_tohsaka/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_rin_tohsaka/nude.geo.json",
+    "texture": "skins/jenny/ext_rin_tohsaka/texture.png",
+    "hand": "textures/skins/jenny/ext_rin_tohsaka/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_robin",
+    "name": "Robin",
+    "model": "geo/skins/jenny/ext_robin/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_robin/nude.geo.json",
+    "texture": "skins/jenny/ext_robin/texture.png",
+    "hand": "textures/skins/jenny/ext_robin/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_skeleton",
+    "name": "Skeleton",
+    "model": "geo/skins/jenny/ext_skeleton/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_skeleton/nude.geo.json",
+    "texture": "skins/jenny/ext_skeleton/texture.png",
+    "hand": "textures/skins/jenny/ext_skeleton/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_smatryashiy",
+    "name": "Smatryashiy",
+    "model": "geo/skins/jenny/ext_smatryashiy/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_smatryashiy/nude.geo.json",
+    "texture": "skins/jenny/ext_smatryashiy/texture.png",
+    "hand": "textures/skins/jenny/ext_smatryashiy/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_spider_gwen",
+    "name": "Spider Gwen",
+    "model": "geo/skins/jenny/ext_spider_gwen/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_spider_gwen/nude.geo.json",
+    "texture": "skins/jenny/ext_spider_gwen/texture.png",
+    "hand": "textures/skins/jenny/ext_spider_gwen/hand.png"
+  },
+  {
+    "type": "allie",
+    "id": "ext_star_platinum",
+    "name": "Star Platinum",
+    "model": "geo/skins/allie/ext_star_platinum/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/allie/ext_star_platinum/texture.png",
+    "hand": "textures/skins/allie/ext_star_platinum/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_tips",
+    "name": "Tips",
+    "model": "geo/skins/ellie/ext_tips/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_tips/nude.geo.json",
+    "texture": "skins/ellie/ext_tips/texture.png",
+    "hand": "textures/skins/ellie/ext_tips/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_vd_jenny",
+    "name": "VD Jenny",
+    "model": "geo/skins/jenny/ext_vd_jenny/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_vd_jenny/nude.geo.json",
+    "texture": "skins/jenny/ext_vd_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_vd_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_valkyrie",
+    "name": "Valkyrie",
+    "model": "geo/skins/jenny/ext_valkyrie/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_valkyrie/nude.geo.json",
+    "texture": "skins/jenny/ext_valkyrie/texture.png",
+    "hand": "textures/skins/jenny/ext_valkyrie/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_vivian",
+    "name": "Vivian",
+    "model": "geo/skins/jenny/ext_vivian/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_vivian/nude.geo.json",
+    "texture": "skins/jenny/ext_vivian/texture.png",
+    "hand": "textures/skins/jenny/ext_vivian/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_zhu_yuan",
+    "name": "Zhu Yuan",
+    "model": "geo/skins/jenny/ext_zhu_yuan/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_zhu_yuan/nude.geo.json",
+    "texture": "skins/jenny/ext_zhu_yuan/texture.png",
+    "hand": "textures/skins/jenny/ext_zhu_yuan/hand.png"
+  },
+  {
+    "type": "galath",
+    "id": "ext_blaze_galaht_alt",
+    "name": "Blaze Galath (Alt)",
+    "model": "geo/skins/galath/ext_blaze_galaht_alt/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/galath/ext_blaze_galaht_alt/texture.png",
+    "hand": "textures/skins/galath/ext_blaze_galaht_alt/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_emo_kitty",
+    "name": "Emo Kitty",
+    "model": "geo/skins/jenny/ext_emo_kitty/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_emo_kitty/nude.geo.json",
+    "texture": "skins/jenny/ext_emo_kitty/texture.png",
+    "hand": "textures/skins/jenny/ext_emo_kitty/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_gothicc",
+    "name": "Gothic",
+    "model": "geo/skins/jenny/ext_gothicc/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_gothicc/nude.geo.json",
+    "texture": "skins/jenny/ext_gothicc/texture.png",
+    "hand": "textures/skins/jenny/ext_gothicc/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_jenny_allay",
+    "name": "Jenny Allay",
+    "model": "geo/skins/jenny/ext_jenny_allay/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_jenny_allay/nude.geo.json",
+    "texture": "skins/jenny/ext_jenny_allay/texture.png",
+    "hand": "textures/skins/jenny/ext_jenny_allay/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_komi",
+    "name": "Komi",
+    "model": "geo/skins/jenny/ext_komi/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_komi/nude.geo.json",
+    "texture": "skins/jenny/ext_komi/texture.png",
+    "hand": "textures/skins/jenny/ext_komi/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_yamato",
+    "name": "Yamato",
+    "model": "geo/skins/ellie/ext_yamato/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_yamato/nude.geo.json",
+    "texture": "skins/ellie/ext_yamato/texture.png",
+    "hand": "textures/skins/ellie/ext_yamato/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_1_5_outfit1_ilulu",
+    "name": "Ilulu",
+    "model": "geo/skins/luna/ext_1_5_outfit1_ilulu/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_1_5_outfit1_ilulu/texture.png",
+    "hand": "textures/skins/luna/ext_1_5_outfit1_ilulu/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_ankhagoth",
+    "name": "AnkhaGoth",
+    "model": "geo/skins/luna/ext_ankhagoth/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_ankhagoth/texture.png",
+    "hand": "textures/skins/luna/ext_ankhagoth/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_temmie_2",
+    "name": "Temmie",
+    "model": "geo/skins/luna/ext_temmie_2/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_temmie_2/texture.png",
+    "hand": "textures/skins/luna/ext_temmie_2/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_zoologist_alt",
+    "name": "Zoologist (Alt)",
+    "model": null,
+    "nude": null,
+    "texture": "skins/luna/ext_zoologist_alt/texture.png",
+    "hand": "textures/skins/luna/ext_zoologist_alt/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_temu",
+    "name": "Temu",
+    "model": "geo/skins/luna/ext_temu/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_temu/texture.png",
+    "hand": "textures/skins/luna/ext_temu/hand.png"
+  },
+  {
+    "type": "slime",
+    "id": "ext_suu",
+    "name": "Suu",
+    "model": "geo/skins/slime/ext_suu/dressed.geo.json",
+    "nude": "geo/skins/slime/ext_suu/nude.geo.json",
+    "texture": "skins/slime/ext_suu/texture.png",
+    "hand": "textures/skins/slime/ext_suu/hand.png"
+  },
+  {
+    "type": "slime",
+    "id": "ext_lola_reindeer_model",
+    "name": "Lola reindeer",
+    "model": "geo/skins/slime/ext_lola_reindeer_model/dressed.geo.json",
+    "nude": "geo/skins/slime/ext_lola_reindeer_model/nude.geo.json",
+    "texture": "skins/slime/ext_lola_reindeer_model/texture.png",
+    "hand": "textures/skins/slime/ext_lola_reindeer_model/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_varesa_momo",
+    "name": "Varesa Momo",
+    "model": "geo/skins/jenny/ext_varesa_momo/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_varesa_momo/nude.geo.json",
+    "texture": "skins/jenny/ext_varesa_momo/texture.png",
+    "hand": "textures/skins/jenny/ext_varesa_momo/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_blowjob",
+    "name": "Bia BlowJob",
+    "model": "geo/skins/bia/ext_bia_blowjob/nude.geo.json",
+    "nude": "geo/skins/bia/ext_bia_blowjob/nude.geo.json",
+    "texture": "skins/bia/ext_bia_blowjob/texture.png",
+    "hand": "textures/skins/bia/ext_bia_blowjob/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_noobiaalt_2",
+    "name": "NoobiaALT",
+    "model": "geo/skins/bia/ext_noobiaalt_2/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_noobiaalt_2/nude.geo.json",
+    "texture": "skins/bia/ext_noobiaalt_2/texture.png",
+    "hand": "textures/skins/bia/ext_noobiaalt_2/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_zoeyistoosmall",
+    "name": "ZoeyIsTooSmall",
+    "model": "geo/skins/bia/ext_zoeyistoosmall/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_zoeyistoosmall/nude.geo.json",
+    "texture": "skins/bia/ext_zoeyistoosmall/texture.png",
+    "hand": "textures/skins/bia/ext_zoeyistoosmall/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_alex_i_m_stuck_version",
+    "name": "Alex (I 'm Stuck Version)",
+    "model": "geo/skins/jenny/ext_alex_i_m_stuck_version/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_alex_i_m_stuck_version/nude.geo.json",
+    "texture": "skins/jenny/ext_alex_i_m_stuck_version/texture.png",
+    "hand": "textures/skins/jenny/ext_alex_i_m_stuck_version/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_dorothy_jenny_mod_model_1",
+    "name": "Dorothy",
+    "model": "geo/skins/jenny/ext_dorothy_jenny_mod_model_1/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_dorothy_jenny_mod_model_1/nude.geo.json",
+    "texture": "skins/jenny/ext_dorothy_jenny_mod_model_1/texture.png",
+    "hand": "textures/skins/jenny/ext_dorothy_jenny_mod_model_1/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fk_halloween_jenny_mod_model",
+    "name": "FK Halloween",
+    "model": "geo/skins/jenny/ext_fk_halloween_jenny_mod_model/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_fk_halloween_jenny_mod_model/nude.geo.json",
+    "texture": "skins/jenny/ext_fk_halloween_jenny_mod_model/texture.png",
+    "hand": "textures/skins/jenny/ext_fk_halloween_jenny_mod_model/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_ganyu_jenny_mod_model",
+    "name": "Ganyu",
+    "model": "geo/skins/jenny/ext_ganyu_jenny_mod_model/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_ganyu_jenny_mod_model/nude.geo.json",
+    "texture": "skins/jenny/ext_ganyu_jenny_mod_model/texture.png",
+    "hand": "textures/skins/jenny/ext_ganyu_jenny_mod_model/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_mona_jenny_mod_model",
+    "name": "Mona",
+    "model": "geo/skins/jenny/ext_mona_jenny_mod_model/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_mona_jenny_mod_model/dressed.geo.json",
+    "texture": "skins/jenny/ext_mona_jenny_mod_model/texture.png",
+    "hand": "textures/skins/jenny/ext_mona_jenny_mod_model/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_mori_fapcraft",
+    "name": "Mori",
+    "model": "geo/skins/jenny/ext_mori_fapcraft/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_mori_fapcraft/nude.geo.json",
+    "texture": "skins/jenny/ext_mori_fapcraft/texture.png",
+    "hand": "textures/skins/jenny/ext_mori_fapcraft/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_noobia_2",
+    "name": "Noobia",
+    "model": "geo/skins/bia/ext_noobia_2/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_noobia_2/nude.geo.json",
+    "texture": "skins/bia/ext_noobia_2/texture.png",
+    "hand": "textures/skins/bia/ext_noobia_2/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_tohru",
+    "name": "Tohru",
+    "model": "geo/skins/jenny/ext_tohru/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_tohru/nude.geo.json",
+    "texture": "skins/jenny/ext_tohru/texture.png",
+    "hand": "textures/skins/jenny/ext_tohru/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_impie_colette",
+    "name": "Impie Colette",
+    "model": "geo/skins/jenny/ext_impie_colette/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_impie_colette/nude.geo.json",
+    "texture": "skins/jenny/ext_impie_colette/texture.png",
+    "hand": "textures/skins/jenny/ext_impie_colette/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_rebecca",
+    "name": "Rebecca",
+    "model": null,
+    "nude": null,
+    "texture": "skins/bia/ext_rebecca/texture.png",
+    "hand": "textures/skins/bia/ext_rebecca/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_rebecca_bunny_1",
+    "name": "Rebecca bunny",
+    "model": null,
+    "nude": null,
+    "texture": "skins/luna/ext_rebecca_bunny_1/texture.png",
+    "hand": "textures/skins/luna/ext_rebecca_bunny_1/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_toychica",
+    "name": "ToyChica",
+    "model": "geo/skins/bia/ext_toychica/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_toychica/nude.geo.json",
+    "texture": "skins/bia/ext_toychica/texture.png",
+    "hand": "textures/skins/bia/ext_toychica/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_tsunade_naruto",
+    "name": "Tsunade (Naruto)",
+    "model": "geo/skins/jenny/ext_tsunade_naruto/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_tsunade_naruto/nude.geo.json",
+    "texture": "skins/jenny/ext_tsunade_naruto/texture.png",
+    "hand": "textures/skins/jenny/ext_tsunade_naruto/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_assets",
+    "name": "Ankha (Alt)",
+    "model": "geo/skins/bia/ext_assets/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_assets/nude.geo.json",
+    "texture": "skins/bia/ext_assets/texture.png",
+    "hand": "textures/skins/bia/ext_assets/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_amogus_568_1_1718027119",
+    "name": "Amogus",
+    "model": "geo/skins/bia/ext_amogus_568_1_1718027119/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_amogus_568_1_1718027119/nude.geo.json",
+    "texture": "skins/bia/ext_amogus_568_1_1718027119/texture.png",
+    "hand": "textures/skins/bia/ext_amogus_568_1_1718027119/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_reimu_model_722_1_1735778248",
+    "name": "Reimu",
+    "model": "geo/skins/jenny/ext_reimu_model_722_1_1735778248/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_reimu_model_722_1_1735778248/nude.geo.json",
+    "texture": "skins/jenny/ext_reimu_model_722_1_1735778248/texture.png",
+    "hand": "textures/skins/jenny/ext_reimu_model_722_1_1735778248/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_lopunny",
+    "name": "Lopunny",
+    "model": "geo/skins/bia/ext_lopunny/nude.geo.json",
+    "nude": "geo/skins/bia/ext_lopunny/nude.geo.json",
+    "texture": "skins/bia/ext_lopunny/texture.png",
+    "hand": "textures/skins/bia/ext_lopunny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_bonfie",
+    "name": "Bonfie",
+    "model": "geo/skins/jenny/ext_bonfie/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_bonfie/nude.geo.json",
+    "texture": "skins/jenny/ext_bonfie/texture.png",
+    "hand": "textures/skins/jenny/ext_bonfie/hand.png"
+  },
+  {
+    "type": "ellie",
+    "id": "ext_darkness_jenny",
+    "name": "Darkness Jenny",
+    "model": "geo/skins/ellie/ext_darkness_jenny/dressed.geo.json",
+    "nude": "geo/skins/ellie/ext_darkness_jenny/nude.geo.json",
+    "texture": "skins/ellie/ext_darkness_jenny/texture.png",
+    "hand": "textures/skins/ellie/ext_darkness_jenny/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_fern_jenny",
+    "name": "Fern Jenny",
+    "model": "geo/skins/jenny/ext_fern_jenny/dressed.geo.json",
+    "nude": "geo/skins/jenny/ext_fern_jenny/nude.geo.json",
+    "texture": "skins/jenny/ext_fern_jenny/texture.png",
+    "hand": "textures/skins/jenny/ext_fern_jenny/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_gawr_gura",
+    "name": "Gawr Gura",
+    "model": "geo/skins/luna/ext_gawr_gura/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_gawr_gura/texture.png",
+    "hand": "textures/skins/luna/ext_gawr_gura/hand.png"
+  },
+  {
+    "type": "jenny",
+    "id": "ext_pomni_full_a",
+    "name": "Pomni Full A",
+    "model": "geo/skins/jenny/ext_pomni_full_a/nude.geo.json",
+    "nude": "geo/skins/jenny/ext_pomni_full_a/nude.geo.json",
+    "texture": "skins/jenny/ext_pomni_full_a/texture.png",
+    "hand": "textures/skins/jenny/ext_pomni_full_a/hand.png"
+  },
+  {
+    "type": "luna",
+    "id": "ext_yuudachi",
+    "name": "Yuudachi",
+    "model": "geo/skins/luna/ext_yuudachi/dressed.geo.json",
+    "nude": null,
+    "texture": "skins/luna/ext_yuudachi/texture.png",
+    "hand": "textures/skins/luna/ext_yuudachi/hand.png"
+  },
+  {
+    "type": "bia",
+    "id": "ext_bia_noelle",
+    "name": "诺艾尔bia Noelle",
+    "model": "geo/skins/bia/ext_bia_noelle/dressed.geo.json",
+    "nude": "geo/skins/bia/ext_bia_noelle/dressed.geo.json",
+    "texture": "skins/bia/ext_bia_noelle/texture.png",
+    "hand": "textures/skins/bia/ext_bia_noelle/hand.png"
+  }
+]
